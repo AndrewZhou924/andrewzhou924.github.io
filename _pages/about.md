@@ -101,7 +101,7 @@ AlphaDiana: A System for Evaluating Reasoning Agents.
 Jinbo Hu, Menghan Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda,  
 Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️  
 Technical Report.
-[paper (coming soon)]
+[[paper]](https://openreview.net/attachment?id=4vARlk9o95&name=pdf)
 [[code]](https://github.com/tmlr-group/AlphaDiana)
 <!-- [[website]]() -->
 
@@ -114,7 +114,7 @@ Technical Report.
 <div class='paper-box-text' markdown="1">
 
 The Easy, the Hard, and the Learnable: Confidence and Difficulty-Adaptive Policy Optimization for LLM Reasoning.  
-**Zhanke Zhou\***, Xiangyu Lu, Chentao Cao\*, Brando Miranda, Tongliang Liu, Bo Han✉️, Sanmi Koyejo  
+**Zhanke Zhou\***, Xiangyu Lu\*, Chentao Cao, Brando Miranda, Tongliang Liu, Bo Han✉️, Sanmi Koyejo  
 ICML 2026.
 [[paper]](https://arxiv.org/abs/2606.07950)
 [[code]](https://github.com/tmlr-group/CoDaPO)
@@ -626,5 +626,5 @@ I benefit a lot from these awesome materials. Thanks!
 
 <!-- <div align=center> -->
 <!-- <a href='https://clustrmaps.com/site/1byjf'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=400&t=tt&d=EuVM39DBt0G0cQJh20EJFBL7BHU5A5hzsTXUdCbe7Ic&co=ffffff&ct=808080'/></a> -->
-<a href='https://clustrmaps.com/site/1byjf'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=a&t=m&d=EuVM39DBt0G0cQJh20EJFBL7BHU5A5hzsTXUdCbe7Ic&co=ffffff&ct=808080'/></a>
+<!-- <a href='https://clustrmaps.com/site/1byjf'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=a&t=m&d=EuVM39DBt0G0cQJh20EJFBL7BHU5A5hzsTXUdCbe7Ic&co=ffffff&ct=808080'/></a> -->
 <!-- </div> -->
