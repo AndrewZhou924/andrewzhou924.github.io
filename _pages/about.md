@@ -16,49 +16,46 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am (Andrew) Zhanke Zhou, a PhD student at [TMLR group](https://bhanml.github.io/group.html) of Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
+I am (Andrew) Zhanke Zhou, a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
 
-<!-- and working with [Prof. Jiangchao Yao](https://sunarker.github.io/). -->
-<!-- I was a visiting student at [STAIR lab](https://stair.cs.stanford.edu/team/) of Stanford University, working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/). -->
-<!-- Prior to that, I was a visiting student at [LARS group](https://lars-group.github.io/pages/group.html) of Tsinghua University, working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/). -->
+My research advances **trustworthy machine reasoning with foundation models** to solve complex problems and accelerate scientific discovery. I study reasoning capability together with reliability, robustness, safety, interpretability, and computational cost.
 
-My research advances **trustworthy machine reasoning** with foundation models as a pathway toward AGI, with the goal of solving complex problems and accelerating scientific discovery in domains such as mathematics, physics, and bioinformatics. I view reasoning as a multidimensional capability that must combine strong problem-solving power with robustness, safety, and interpretability. My work develops principled methodologies, rigorous evaluations, and impactful applications to systematically advance these dimensions.
-- **Methodology of Trustworthy Machine Reasoning:** 
-How to conduct trustworthy reasoning and solve problems?  
-[[AlphaApollo]](https://github.com/tmlr-group/AlphaApollo)
-[[CoDaPO]](https://arxiv.org/abs/2606.07950)
-[[RewardFlow]](https://arxiv.org/abs/2603.18859)
-[[ECON]](https://arxiv.org/abs/2506.08292)
-<!-- [[GRA]](https://arxiv.org/abs/2306.09104) 
-[[RGIB]](https://arxiv.org/abs/2311.01196) 
-[[Subgraph]](https://arxiv.org/abs/2403.10231) 
-[[AdaProp]](https://arxiv.org/abs/2205.15319) -->
-- **Evaluation of Trustworthy Machine Reasoning:** 
-Where is the boundary of reasoning capabilities, and why?  
-[[AlphaDiana]](https://github.com/tmlr-group/AlphaDiana)
-[[AR-Bench]](https://arxiv.org/abs/2506.08295) 
-[[NoRa]](https://arxiv.org/abs/2410.23856)
-[[Landscape of thoughts]](https://arxiv.org/abs/2503.22165)
-[[DeepInception]](https://arxiv.org/abs/2311.03191) 
-<!-- [[VeriBench]](https://openreview.net/pdf?id=rWkGFmnSNl) -->
-<!-- [[MIA survey]](https://arxiv.org/abs/2411.10023) -->
-- **Application of Trustworthy Machine Reasoning:** 
-How to boost scientific discovery and solve real-world problems?  
-[[RePO]](https://arxiv.org/abs/2603.05900)
-[[Learning to Evolve]](https://openreview.net/pdf?id=WnZHbe1Gu0)
-[[Deliberate Evolution]](https://arxiv.org/abs/2606.04360)
-[[Neural Atoms]](https://arxiv.org/abs/2311.01276) 
+# The Alpha Systems
+{: #alpha-systems}
 
-<!-- - Developing advanced trustworthy reasoning systems (incorporating RL and tool learning) [[AR-Bench]](https://arxiv.org/abs/2506.08295) [[Landscape of thoughts]](https://arxiv.org/abs/2503.22165) [[ECON]](https://arxiv.org/abs/2506.08292)
-- Comprehensive evaluation and benchmarking of foundation model trustworthiness [[NoRa]](https://arxiv.org/abs/2410.23856) [[DeepInception]](https://arxiv.org/abs/2311.03191) [[G-effect]](https://arxiv.org/abs/2502.19301) [[NTTA]](https://arxiv.org/abs/2502.14604) [[EOE]](https://arxiv.org/abs/2406.00806)
-- Trustworthy machine learning and reasoning on (knowledge) graphs [[GRA]](https://arxiv.org/abs/2306.09104) [[RGIB]](https://arxiv.org/abs/2311.01196) [[Subgraph]](https://arxiv.org/abs/2403.10231) [[Neural Atoms]](https://arxiv.org/abs/2311.01276) [[AdaProp]](https://arxiv.org/abs/2205.15319) [[KGTuner]](https://arxiv.org/abs/2205.02460) -->
+My current work centers on three complementary systems for **solving tasks, measuring results, and improving future performance**.
 
-I am leading the reasoning team in TMLR group and fortunately working with several talented researchers. **We welcome potential collaborations in various forms, including visiting PhD students, research assistants, and undergraduate trainees.**
-<!-- (please read this [advertisement](https://www.xiaohongshu.com/explore/68c7dfe9000000001d017da3?note_flow_source=wechat&xsec_token=CBwA6KwvP2vVZQdPZxxZcbsYbxjJ4e8knCfUJnwDohnMg=)). --> 
-*Feel free to email [Prof. Bo Han](mailto:bhanml@comp.hkbu.edu.hk) and [me](mailto:cszkzhou@comp.hkbu.edu.hk) to discuss collaboration opportunities*
-(my email: cszkzhou@comp.hkbu.edu.hk).
+<div class="alpha-systems">
+  <section class="alpha-system alpha-system--apollo" aria-labelledby="alpha-apollo-title">
+    <p class="alpha-system__role">01 · Solve</p>
+    <h2 id="alpha-apollo-title"><a href="https://alphaapollo.org/">AlphaApollo</a></h2>
+    <p>Deep agentic reasoning across mathematics, software, biology, and robotics, combining models, tools, skills, and verifiable execution workflows.</p>
+    <p class="alpha-system__links"><a href="https://alphaapollo.org/">Website</a> · <a href="https://github.com/tmlr-group/AlphaApollo">Code</a> · <a href="https://arxiv.org/abs/2510.06261">Paper</a></p>
+  </section>
+  <section class="alpha-system alpha-system--diana" aria-labelledby="alpha-diana-title">
+    <p class="alpha-system__role">02 · Measure</p>
+    <h2 id="alpha-diana-title"><a href="https://alphadiana.org/">AlphaDiana</a></h2>
+    <p>Evaluate agents on verifiable reasoning tasks; compare models and harnesses through scores, resource use, failure diagnostics, and execution traces.</p>
+    <p class="alpha-system__links"><a href="https://alphadiana.org/">Website</a> · <a href="https://github.com/tmlr-group/AlphaDiana">Code</a> · <a href="https://arxiv.org/abs/2610.20675">Paper</a></p>
+  </section>
+  <section class="alpha-system alpha-system--hebe" aria-labelledby="alpha-hebe-title">
+    <p class="alpha-system__role">03 · Optimize</p>
+    <h2 id="alpha-hebe-title"><a href="https://alphahebe.org/">AlphaHebe</a></h2>
+    <p>Improve agent harnesses and models using task feedback, candidate evaluation, and version selection within a defined budget.</p>
+    <p class="alpha-system__links"><a href="https://alphahebe.org/">Website</a> · <a href="https://github.com/tmlr-group/AlphaHebe">Code</a></p>
+  </section>
+</div>
 
-<!-- We are also organizing the [TMLR Young Scientist Seminars](https://tmlr-group.github.io/seminars/TMLR_YSS.html) and actively seeking researchers interested in sharing their work. If you would like to give a talk, we encourage you to reach out to us. -->
+Apollo produces solutions and execution evidence; Diana measures their quality and cost; Hebe uses feedback to improve the models and workflows used in subsequent runs.
+
+# Other Research
+{: #research}
+
+- **Reasoning and learning:** reinforcement learning, tool use, and multi-agent coordination, including [CoDaPO](https://arxiv.org/abs/2606.07950), [RewardFlow](https://arxiv.org/abs/2603.18859), [Co-rewarding](https://openreview.net/forum?id=fDk95XPsCU), and [ECON](https://arxiv.org/abs/2506.08292).
+- **Evaluation and understanding:** capability boundaries, robustness, and interpretability, including [AR-Bench](https://arxiv.org/abs/2506.08295), [NoRa](https://arxiv.org/abs/2410.23856), [Landscape of Thoughts](https://arxiv.org/abs/2503.22165), and [SATBench](https://aclanthology.org/2025.emnlp-main.1716/).
+- **Scientific and structured reasoning:** molecular optimization, symbolic regression, spatial reasoning, and knowledge graphs, including [RePO](https://arxiv.org/abs/2603.05900), [Deliberate Evolution](https://arxiv.org/abs/2606.04360), [Spatial Harness](https://spatial-harness.github.io/), [Neural Atoms](https://arxiv.org/abs/2311.01276), and [AdaProp](https://arxiv.org/abs/2205.15319).
+
+I lead the reasoning team in the TMLR Group. **We welcome collaborations with visiting Ph.D. students, research assistants, and undergraduate trainees.** Please email [Prof. Bo Han](mailto:bhanml@comp.hkbu.edu.hk) and [me](mailto:cszkzhou@comp.hkbu.edu.hk) to discuss opportunities.
 
 # 📖 Education and Experience
 - *2022.09 - present*, Ph.D. Student, TMLR Group, Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/).
@@ -67,46 +64,13 @@ I am leading the reasoning team in TMLR group and fortunately working with sever
 - *2017.09 – 2021.06*, B.E. in Electronics and Information Engineering (SeedClass), Huazhong University of Science and Technology.
 
 # 📝 Core Publications
+
 \* Co-first author, ✉️ Corresponding author.
 
-<!-- AlphaApollo -->
-<div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/AlphaApollo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+Conference and journal papers appear below; [workshop papers](#workshop-papers) and [technical reports](#technical-reports) are listed separately. [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) provides the full publication record.
 
-AlphaApollo: A System for Deep Agentic Reasoning.  
-**Zhanke Zhou**, Chentao Cao, Xiao Feng, Xuan Li, Zongze Li, Xiangyu Lu, Jiangchao Yao,  
-Weikai Huang, Tian Cheng, Jianghangfan Zhang, Tangyu Jiang, Linrui Xu, Yiming Zheng,  
-Brando Miranda, Tongliang Liu, Sanmi Koyejo, Masashi Sugiyama, Bo Han✉️  
-Technical Report.
-[[paper]](https://arxiv.org/abs/2510.06261)
-[[code]](https://github.com/tmlr-group/AlphaApollo)
-[[website]](https://alphaapollo.org/)
-<!-- [[slides]]() -->
-<!-- [[poster]]() -->
-<!-- [[EN-video]]() -->
-<!-- [[CN-video]]() -->
-<!-- [[CN-blog]]() -->
-<!-- [[twitter]]() -->
-</div>
-</div>
+<!-- Publication status checked against all 42 Scholar records on 2026-12-05: 28 conference/journal papers and 5 workshop papers. Existing media links are retained. Preprint years are not used as venue years. -->
 
-<!-- AlphaDiana -->
-<div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/AlphaDiana.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-AlphaDiana: A System for Evaluating Reasoning Agents.  
-**Zhanke Zhou**, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu,  
-Jinbo Hu, Menghan Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda,  
-Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️  
-Technical Report.
-[[paper]](https://openreview.net/attachment?id=4vARlk9o95&name=pdf)
-[[code]](https://github.com/tmlr-group/AlphaDiana)
-<!-- [[website]]() -->
-
-</div>
-</div>
 
 <!-- CoDaPO -->
 <div class='paper-box'><div class='paper-box-image'><div>
@@ -187,6 +151,71 @@ NeurIPS 2024.
 
 # 📝 Selected Publications
 
+## 2026
+
+<!-- Scholar: mB3voiENLucC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+RewardFlow: Can Action-Level Reward Be Estimated from State-Graph Topology in Agentic RL?  
+Xiao Feng, Bo Han, **Zhanke Zhou**, Jiaqi Fan, Jiangchao Yao, Ka Ho Li, Dahai Yu, Michael Kwok-Po Ng  
+NeurIPS 2026.  
+[[paper]](https://arxiv.org/abs/2603.18859)
+[[code]](https://github.com/tmlr-group/RewardFlow)
+
+</div>
+</div>
+
+<!-- Scholar: kRWSkSYxWN8C -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Bayes-Sufficient Compression Is Not Enough: How Does Communication Help Multi-Agent Systems?  
+Yi Xie, **Zhanke Zhou**, Yi Fan, Yong Ge, Bo Han, Bo Liu  
+NeurIPS 2026.  
+[[paper]](https://arxiv.org/abs/2610.03769)
+
+</div>
+</div>
+
+<!-- Scholar: bnK-pcrLprsC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines.  
+Chentao Cao\*, **Zhanke Zhou\***, Sangni Duan, Bo Han✉️, Hang Li  
+NeurIPS 2026.  
+[[paper]](https://arxiv.org/abs/2611.11344)
+[[website]](https://spatial-harness.github.io/)
+
+</div>
+</div>
+
+<!-- Scholar: Mojj43d5GZwC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+On the Information Loss of Multi-Token Prediction: Origin and Solution.  
+Tangyu Jiang, **Zhanke Zhou**, Haodi Wang, Yiu-ming Cheung, Xiaohua Jia, Bo Han  
+NeurIPS 2026.  
+[[paper]](https://arxiv.org/abs/2611.31966)
+
+</div>
+</div>
+
+<!-- Scholar: XiVPGOgt02cC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+When Credit Turns Against Tools: Transition-Aware Credit Assignment in Agentic Reinforcement Learning.  
+Xiangyu Lu, **Zhanke Zhou**, Jiazhe Ning, Chentao Cao, Jiangchao Yao, Bo Han  
+NeurIPS 2026.  
+[[paper]](https://arxiv.org/abs/2611.11330)
+
+</div>
+</div>
+
+
 <!-- Deliberate Evolution -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <img src='/_pages/data/figures/DeliberateEvolution.png' alt="sym" width="100%"></div></div>
@@ -211,8 +240,34 @@ Xuan Li, **Zhanke Zhou**, Zongze Li, Jiangchao Yao, Yu Rong, Lu Zhang, Bo Han✉
 ICLR 2026.
 [[paper]](https://arxiv.org/abs/2603.05900)
 [[code]](https://github.com/tmlr-group/RePO)
-[[slides]](/_pages/data/slides-RePO.pdf)
-[[poster]](/_pages/data/poster-RePO.pdf)
+</div>
+</div>
+
+<!-- Scholar: ZeXyd9-uunAC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models.  
+Zizhuo Zhang\*, Jianing Zhu\*, Xinmu Ge\*, Zihua Zhao\*, **Zhanke Zhou**, Xuan Li, Xiao Feng, Jiangchao Yao✉️, Bo Han✉️  
+ICLR 2026.  
+[[paper]](https://openreview.net/forum?id=fDk95XPsCU)
+[[code]](https://github.com/tmlr-group/Co-rewarding)
+
+</div>
+</div>
+
+## 2025
+
+<!-- Scholar: 4TOpqqG69KYC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+SATBench: Benchmarking LLMs' Logical Reasoning via Automated Puzzle Generation from SAT Formulas.  
+Anjiang Wei\*, Yuheng Wu\*, Yingjia Wan, Tarun Suresh, Huanmi Tan, **Zhanke Zhou**, Sanmi Koyejo, Ke Wang, Alex Aiken  
+EMNLP 2025.  
+[[paper]](https://aclanthology.org/2025.emnlp-main.1716/)
+[[code]](https://github.com/Anjiang-Wei/SATBench)
+
 </div>
 </div>
 
@@ -274,6 +329,32 @@ ICLR 2025.
 </div>
 
 
+<!-- Scholar: kNdYIx-mwKoC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Eliciting Causal Abilities in Large Language Models for Reasoning Tasks.  
+Yajing Wang, Zongwei Luo✉️, Jingzhe Wang, **Zhanke Zhou**, Yongqiang Chen, Bo Han  
+AAAI 2025.  
+[[paper]](https://ojs.aaai.org/index.php/AAAI/article/view/33669)
+
+</div>
+</div>
+
+<!-- Scholar: 3fE2CSJIrl8C -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Physics Reasoner: Knowledge-Augmented Reasoning for Solving Physics Problems with Large Language Models.  
+Xinyu Pang, Ruixin Hong, **Zhanke Zhou**, Fangrui Lv, Xinwei Yang, Zhilong Liang, Bo Han, Changshui Zhang  
+COLING 2025.  
+[[paper]](https://aclanthology.org/2025.coling-main.747/)
+
+</div>
+</div>
+
+## 2024
+
 <!-- Cross-domain Finetuning -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <img src='/_pages/data/figures/CoPA.png' alt="sym" width="100%"></div></div>
@@ -284,32 +365,9 @@ Hongduan Tian, Feng Liu, **Zhanke Zhou**, Tongliang Liu, Chengqi Zhang, Bo Han�
 NeurIPS 2024.
 [[paper]](https://arxiv.org/abs/2410.12474)
 [[code]](https://github.com/tmlr-group/CoPA)
-[[slides]](/_pages/data/slides-CoPA.pdf)
-[[poster]](/_pages/data/poster-CoPA.pdf)
 [[CN-video]](https://www.bilibili.com/video/BV1vaUNYTEr3/?t=629)
 <!-- [[CN-blog]]() -->
 <!-- [[twitter]]() -->
-</div>
-</div>
-
-
-<!-- DeepInception -->
-<div class='paper-box'><div class='paper-box-image'><div>
-<!-- <img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-DeepInception: Hypnotize Large Language Model to Be Jailbreaker.  
-Xuan Li\*, **Zhanke Zhou\***, Jianing Zhu\*, Jiangchao Yao, Tongliang Liu, Bo Han✉️  
-NeurIPS 2024 SafeGenAI Workshop.
-[[paper]](https://arxiv.org/abs/2311.03191.pdf)
-[[code]](https://github.com/tmlr-group/DeepInception)
-<!-- [[website]](https://deepinception.github.io/) -->
-[[slides]](./_pages/data/slides-DeepInception.pdf)
-[[twitter]](https://twitter.com/Jianing9810/status/1721894260231098812)
-[[CN-video]](https://www.bilibili.com/video/BV16N4y1i7Rw/?t=2477)
-[[CN-blog]](https://mp.weixin.qq.com/s/PufSBheCrJsjzkC4LD20Nw)
-[[DeepTech]](https://mp.weixin.qq.com/s/kN_tmAADSHLHEbgNB7Z3Ng)
 </div>
 </div>
 
@@ -385,25 +443,7 @@ TMLR 2024.
 </div>
 
 
-<!-- Arxiv 2024 - Model Inversion Attacks -->
-<div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/MIA-survey.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Model Inversion Attacks: A Survey of Approaches and Countermeasures.  
-**Zhanke Zhou\***, Jianing Zhu\*, Fengfei Yu\*, Xuan Li, Xiong Peng, Tongliang Liu, Bo Han✉️  
-Arxiv 2024.
-[[paper]](https://arxiv.org/abs/2411.10023)
-[[code]](https://github.com/AndrewZhou924/Awesome-model-inversion-attack)
-<!-- [[slides]]() -->
-<!-- [[poster]]() -->
-<!-- [[EN-video]]() -->
-<!-- [[CN-video]]() -->
-[[CN-blog]](https://mp.weixin.qq.com/s/9B5tFIFfDpu0njeTGBGWxQ)
-<!-- [[twitter]]() -->
-</div>
-</div>
-
+## 2023
 
 <!-- NeurIPS 2023 - RGIB -->
 <div class='paper-box'><div class='paper-box-image'><div>
@@ -467,6 +507,8 @@ KDD 2023.
 </div>
 </div>
 
+## 2022
+
 <!-- ACL 2022 - KGTuner -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <img src='/_pages/data/figures/KGTuner.png' alt="sym" width="100%"></div></div>
@@ -481,6 +523,157 @@ ACL 2022 (long paper).
 [[poster]](/_pages/data/poster-KGTuner.pdf)
 [[EN-video]](https://www.youtube.com/watch?v=wSbJKPtUNjo/&t=1h52m)
 [[CN-blog]](https://mp.weixin.qq.com/s/Pt9j7Zm0ujVQHzt650zYvA)  
+</div>
+</div>
+
+## 2020
+
+<!-- Scholar: 9yKSN-GCB0IC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Enhancing WiFi Multiple Access Performance with Federated Deep Reinforcement Learning.  
+Lyutianyang Zhang, Hao Yin, **Zhanke Zhou**, Sumit Roy, Yaping Sun  
+VTC2020-Fall.  
+[[paper]](https://ieeexplore.ieee.org/document/9348485/)
+[[arXiv]](https://arxiv.org/abs/2102.07019)
+
+</div>
+</div>
+
+# Workshop Papers
+{: #workshop-papers}
+
+<!-- Scholar: g5m5HwL7SMYC; use the Scholar workshop record, not the differently titled ICLR workshop version. -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+Learning to Evolve: Open-ended Molecular Optimization with Progress-shaped RL.  
+Xuan Li, **Zhanke Zhou**, Zongze Li, Jiangchao Yao, Tongliang Liu, Bo Han  
+ICML 2026 · 3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents.  
+[[Scholar]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)
+
+</div>
+</div>
+
+
+<!-- Scholar: M05iB0D1s5AC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+CertJudge: Evaluating Lean Formal-Code With Falsifiable Properties.  
+Ethan S. Hersch\*, Brando Miranda\*, Elyas Obbad, Srivatsava Daruru, **Zhanke Zhou**, Kirill Acharya, Sanmi Koyejo  
+ICML 2026 · 3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents.  
+[[paper]](https://openreview.net/pdf?id=xmHP3UhGQ8)
+
+</div>
+</div>
+
+
+<!-- Scholar: aqlVkmm33-oC; abbreviated author list follows the 2025 record. -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+VeriBench: End-to-End Formal Verification Benchmark for AI Code Generation in Lean 4.  
+Brando Miranda, **Zhanke Zhou**, Allen Nie, et al.  
+ICML 2025 · 2nd AI for Math Workshop.  
+[[Scholar]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)
+
+</div>
+</div>
+
+
+<!-- Scholar: 9ZlFYXVOiuMC -->
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text" markdown="1">
+
+DyPO: Dynamic Policy Optimization for Multi-Turn Interactive Reasoning.  
+Xiao Feng, Bo Han✉️, **Zhanke Zhou**, Jiaqi Fan, Jiangchao Yao, Ka Ho Li, Dahai Yu, Michael Kwok-Po Ng  
+ICML 2025 · Workshop on Programmatic Representations for Agent Learning.  
+[[paper]](https://openreview.net/pdf?id=OWDBiMKYdo)
+
+</div>
+</div>
+
+
+<!-- DeepInception -->
+<div class='paper-box'><div class='paper-box-image'><div>
+<!-- <img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div> -->
+<img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+DeepInception: Hypnotize Large Language Model to Be Jailbreaker.  
+Xuan Li\*, **Zhanke Zhou\***, Jianing Zhu\*, Jiangchao Yao, Tongliang Liu, Bo Han✉️  
+NeurIPS 2024 SafeGenAI Workshop.
+[[paper]](https://arxiv.org/abs/2311.03191.pdf)
+[[code]](https://github.com/tmlr-group/DeepInception)
+<!-- [[website]](https://deepinception.github.io/) -->
+[[slides]](./_pages/data/slides-DeepInception.pdf)
+[[twitter]](https://twitter.com/Jianing9810/status/1721894260231098812)
+[[CN-video]](https://www.bilibili.com/video/BV16N4y1i7Rw/?t=2477)
+[[CN-blog]](https://mp.weixin.qq.com/s/PufSBheCrJsjzkC4LD20Nw)
+[[DeepTech]](https://mp.weixin.qq.com/s/kN_tmAADSHLHEbgNB7Z3Ng)
+</div>
+</div>
+
+# Technical Reports and Preprints
+{: #technical-reports}
+
+<!-- AlphaApollo -->
+<div class='paper-box'><div class='paper-box-image'><div>
+<img src='/_pages/data/figures/AlphaApollo.png' alt="AlphaApollo system overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+AlphaApollo: A System for Deep Agentic Reasoning.  
+**Zhanke Zhou**, Chentao Cao, Xiao Feng, Xuan Li, Zongze Li, Xiangyu Lu, Jiangchao Yao,  
+Weikai Huang, Tian Cheng, Jianghangfan Zhang, Tangyu Jiang, Linrui Xu, Yiming Zheng,  
+Brando Miranda, Tongliang Liu, Sanmi Koyejo, Masashi Sugiyama, Bo Han✉️  
+arXiv:2510.06261. Technical report.
+[[paper]](https://arxiv.org/abs/2510.06261)
+[[code]](https://github.com/tmlr-group/AlphaApollo)
+[[website]](https://alphaapollo.org/)
+<!-- [[slides]]() -->
+<!-- [[poster]]() -->
+<!-- [[EN-video]]() -->
+<!-- [[CN-video]]() -->
+<!-- [[CN-blog]]() -->
+<!-- [[twitter]]() -->
+</div>
+</div>
+
+<!-- AlphaDiana -->
+<div class='paper-box'><div class='paper-box-image'><div>
+<img src='/_pages/data/figures/AlphaDiana.png' alt="AlphaDiana system overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks.  
+**Zhanke Zhou**, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu,  
+Jinbo Hu, Yi Xie, Nico Pelleriti, Shiyang Liu, Menghan Lu, Max Zimmer, Brando Miranda,  
+Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️  
+arXiv:2610.20675. Technical report.
+[[paper]](https://arxiv.org/abs/2610.20675)
+[[code]](https://github.com/tmlr-group/AlphaDiana)
+[[website]](https://alphadiana.org/)
+
+</div>
+</div>
+
+<!-- Arxiv 2024 - Model Inversion Attacks -->
+<div class='paper-box'><div class='paper-box-image'><div>
+<img src='/_pages/data/figures/MIA-survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Model Inversion Attacks: A Survey of Approaches and Countermeasures.  
+**Zhanke Zhou\***, Jianing Zhu\*, Fengfei Yu\*, Xuan Li, Xiong Peng, Tongliang Liu, Bo Han✉️  
+arXiv 2024. Survey preprint.
+[[paper]](https://arxiv.org/abs/2411.10023)
+[[code]](https://github.com/AndrewZhou924/Awesome-model-inversion-attack)
+<!-- [[slides]]() -->
+<!-- [[poster]]() -->
+<!-- [[EN-video]]() -->
+<!-- [[CN-video]]() -->
+[[CN-blog]](https://mp.weixin.qq.com/s/9B5tFIFfDpu0njeTGBGWxQ)
+<!-- [[twitter]]() -->
 </div>
 </div>
 
@@ -621,7 +814,6 @@ I champion open-source research and hope the following resources can benefit you
 <!-- ## References
 I benefit a lot from these awesome materials. Thanks!
 - TODO -->
-
 
 
 <!-- <div align=center> -->

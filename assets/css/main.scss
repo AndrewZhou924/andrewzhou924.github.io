@@ -88,6 +88,61 @@
 
 }
 
+.paper-box.paper-box--text-only .paper-box-text {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+}
+
+.alpha-systems {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+    margin: 1.25em 0;
+}
+
+.alpha-system {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1em;
+    border: 1px solid $border-color;
+    border-top: 3px solid #a46127;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.alpha-system--diana { border-top-color: #39769a; }
+.alpha-system--hebe { border-top-color: #4d805b; }
+
+.alpha-system .alpha-system__role {
+    margin-bottom: 0.5em;
+    color: #555;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.alpha-system h2 {
+    margin: 0 0 0.65em;
+    font-size: 1.15em;
+}
+
+.alpha-system p { font-size: 0.9em; }
+
+.alpha-system .alpha-system__links {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 0.5em;
+}
+
+@media (min-width: 800px) {
+    .alpha-systems {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 

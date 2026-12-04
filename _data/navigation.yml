@@ -2,6 +2,12 @@ main:
   - title: "About"
     url: "/#about-me"
 
+  - title: "Alpha Systems"
+    url: "/#alpha-systems"
+
+  - title: "Research"
+    url: "/#research"
+
   - title: "Education"
     url: "/#-education-and-experience"
 
@@ -10,6 +16,12 @@ main:
 
   - title: "Selected Publications"
     url: "/#-selected-publications"
+
+  - title: "Workshops"
+    url: "/#workshop-papers"
+
+  - title: "Reports"
+    url: "/#technical-reports"
 
   - title: "Awards"
     url: "/#-awards"
