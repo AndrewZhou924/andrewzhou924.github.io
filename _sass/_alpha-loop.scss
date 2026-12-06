@@ -98,7 +98,7 @@
     .alpha-loop__role { margin-bottom: 10px; }
     .alpha-loop__mechanism { padding-bottom: 12px; }
     .alpha-loop__output { min-height: 0; margin: 0 -14px; padding: 8px 14px; span { display: inline; margin-right: 8px; } }
-    .alpha-loop__targets { display: grid; grid-template-columns: 1fr 1.7fr; gap: 12px; div + div { margin: 0; } }
+    .alpha-loop__targets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; div + div { margin: 0; } }
     .alpha-loop__edge { position: relative; flex-direction: row; justify-content: center; min-height: 36px; padding: 0; font-size: 11px; }
     .alpha-loop__edge svg { width: 32px; height: 16px; transform: rotate(90deg); }
     .alpha-loop__edge span { position: absolute; left: calc(50% + 18px); br { display: none; } }
