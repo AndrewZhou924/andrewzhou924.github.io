@@ -470,21 +470,6 @@ ACL 2022 (long paper).
 </div>
 </div>
 
-### 2020
-
-<!-- Scholar: 9yKSN-GCB0IC -->
-<div class="paper-box paper-box--text-only">
-<div class="paper-box-text" markdown="1">
-
-Enhancing WiFi Multiple Access Performance with Federated Deep Reinforcement Learning.<br>
-Lyutianyang Zhang, Hao Yin, **Zhanke Zhou**, Sumit Roy, Yaping Sun<br>
-VTC2020-Fall.<br>
-[[paper]](https://ieeexplore.ieee.org/document/9348485/)
-[[arXiv]](https://arxiv.org/abs/2102.07019)
-
-</div>
-</div>
-
 ## Workshop papers
 {: #workshop-papers}
 {: #workshop-papers}
@@ -523,19 +508,6 @@ VeriBench: End-to-End Formal Verification Benchmark for AI Code Generation in Le
 Brando Miranda, **Zhanke Zhou**, Allen Nie, et al.<br>
 ICML 2025 · 2nd AI for Math Workshop.<br>
 [[Scholar]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)
-
-</div>
-</div>
-
-
-<!-- Scholar: 9ZlFYXVOiuMC -->
-<div class="paper-box paper-box--text-only">
-<div class="paper-box-text" markdown="1">
-
-DyPO: Dynamic Policy Optimization for Multi-Turn Interactive Reasoning.<br>
-Xiao Feng, Bo Han✉️, **Zhanke Zhou**, Jiaqi Fan, Jiangchao Yao, Ka Ho Li, Dahai Yu, Michael Kwok-Po Ng<br>
-ICML 2025 · Workshop on Programmatic Representations for Agent Learning.<br>
-[[paper]](https://openreview.net/pdf?id=OWDBiMKYdo)
 
 </div>
 </div>
