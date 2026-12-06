@@ -82,7 +82,6 @@
     ul { padding-left: 22px; }
     img { max-width: 100%; height: auto; }
     a:hover img { box-shadow: none; }
-    .profile-contact { margin-bottom: 24px; font-size: 14px; }
   }
   .profile-figure { display: block; margin: 22px 0 26px; img { display: block; width: 100%; border-radius: 12px; } }
   .alpha-systems { gap: 12px; margin: 18px 0; grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -205,7 +204,10 @@
     .author__avatar { width: 64px; flex: 0 0 64px; }
     .author__avatar img { width: 64px; min-width: 0; }
     .author__content { padding: 0; min-width: 0; flex: 1; }
-    .author__urls-wrapper { display: none; }
+    .author__urls-wrapper { display: block; flex-basis: 100%; margin: 0; }
+    .sidebar .author__urls { display: flex; flex-wrap: wrap; gap: 0 16px; position: static; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; }
+    .author__urls::before, .author__urls::after, .author__urls .author__description, .author__urls_sm { display: none; }
+    .sidebar .author__urls a { font-size: 13px; min-height: 36px; display: inline-flex; align-items: center; gap: 4px; }
     .sidebar .author__bio { margin: 4px 0 0; }
   }
   .profile-navigation { gap: 8px; padding: 10px 20px; flex-wrap: wrap; }

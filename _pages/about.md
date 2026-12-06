@@ -16,9 +16,6 @@ I study **trustworthy machine reasoning with foundation models**, from reliable 
 
 I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/). Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
-[GitHub](https://github.com/AndrewZhou924) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
-{: .profile-contact}
-
 <section class="hiring-callout" id="collaborations" aria-labelledby="hiring-title">
   <h2 id="hiring-title">Join the TMLR Group</h2>
   <p>We’re recruiting <strong>visiting students, trainees, research assistants, Ph.D. students, and postdoctoral researchers</strong> to advance trustworthy machine reasoning, agentic systems, and AI for science.</p>
