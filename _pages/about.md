@@ -14,9 +14,9 @@ redirect_from:
 I study **trustworthy machine reasoning with foundation models**, from reliable problem solving to scientific discovery.
 {: .profile-intro}
 
-I received my PhD from Hong Kong Baptist University, advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/).
+I received my PhD from **Hong Kong Baptist University**, advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/).
 
-I lead the reasoning team in the [TMLR Group](https://bhanml.github.io/group.html) and work closely with [Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
+I lead the reasoning team in the **[TMLR Group](https://bhanml.github.io/group.html)** and work closely with [Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
 
 I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/)) with [Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/), and at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html)) with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and [Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
