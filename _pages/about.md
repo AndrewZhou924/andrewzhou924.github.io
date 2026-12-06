@@ -231,10 +231,14 @@ We welcome collaborations with **visiting Ph.D. students, research assistants, a
 <details class="career-details" markdown="1">
 <summary>Talks</summary>
 
+- *2026.12*, Trustworthy and Efficient Machine Reasoning with Foundation Models, Tutorial at ACML 2026, Melbourne.
+[[Website]](https://trustworthy-machine-reasoning.github.io/acml26-tutorial.html)
 - *2026.06*, Trustworthy and Efficient Machine Reasoning with Foundation Models
 Tutorial at PAKDD 2026, Hong Kong. 
 [[Website]](https://trustworthy-machine-reasoning.github.io/pakdd26-tutorial.html)
 - *2026.06*, Trustworthy Reasoning with Foundation Models: Robustness, Autonomy, and Interpretability, Doctoral Consortium at PAKDD 2026. 
+- *2026.04*, Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models, @AI Time, Online.
+- *2026.03*, Towards Trustworthy Agentic Reasoning: Methodology, Evaluation, and Applications, @KiMI lab, HKUST (GZ).
 - *2026.01*, Trustworthy Machine Reasoning with Foundation Models, Tutorial at AAAI 2026, Singapore. 
 [[Website]](https://trustworthy-machine-reasoning.github.io/aaai26-tutorial.html)
 [[Slides]](https://trustworthy-machine-reasoning.github.io/AAAI2026Tutorial-TH10-slides-20260120-v6.pdf)
