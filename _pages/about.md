@@ -30,13 +30,6 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
   </div>
 </section>
 
-<picture class="profile-figure">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="/images/alpha/profile-header-mobile-dark.svg">
-  <source media="(max-width: 640px)" srcset="/images/alpha/profile-header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="/images/alpha/profile-header-dark.svg">
-  <img src="/images/alpha/profile-header-light.svg" alt="Trustworthy Machine Reasoning with Foundation Models. Reason with AlphaApollo, measure with AlphaDiana, and improve with AlphaHebe." decoding="async" width="1440">
-</picture>
-
 ## Alpha systems
 {: #alpha-systems}
 
