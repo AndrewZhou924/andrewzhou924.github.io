@@ -60,18 +60,19 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
   alt="CoDaPO weights and resamples questions by confidence and difficulty, compared with uniform GRPO values."
   description="Adapting policy optimization to model confidence and task difficulty."
 %}
+<!-- RewardFlow: Figure 2 from https://arxiv.org/abs/2603.18859v3,
+     rendered from figures/rewardflow_overview.pdf (retrieved 2026-12-06). -->
 {% include research-card.html
-  title="ECON" venue="ICML&nbsp;2025" paper="https://arxiv.org/abs/2506.08292"
-  figure="/_pages/data/figures/ECON.png" preview="/images/research/econ.webp" width="1000" height="483"
-  alt="ECON coordinates execution LLMs through belief networks and a coordinator LLM."
-  description="Coordinating agent beliefs using the Bayesian Nash equilibrium."
-  poster="/_pages/data/poster-ECON.pdf"
+  title="RewardFlow" venue="NeurIPS&nbsp;2026" paper="https://arxiv.org/abs/2603.18859"
+  figure="/_pages/data/figures/RewardFlow.png?v=3" preview="/images/research/rewardflow.webp?v=3" width="1000" height="291"
+  alt="RewardFlow connects shared states across trajectories to estimate action rewards, compared with GRPO, PRMs, and GiGPO, and combines action- and trajectory-level advantages."
+  description="Estimating action-level rewards from the structure of state graphs."
 %}
 </div>
 
-- **[RewardFlow (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2603.18859)**： Estimating action-level rewards from the structure&nbsp;of&nbsp;state&nbsp;graphs.
 - **[TACA (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2611.11330)**： Assigning credit across tool-use transitions for more&nbsp;reliable&nbsp;agent&nbsp;learning.
 - **[Co-rewarding (ICLR&nbsp;2026)](https://openreview.net/forum?id=fDk95XPsCU)**： Self-supervised reinforcement learning&nbsp;to&nbsp;improve&nbsp;reasoning.
+- **[ECON (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08292)**： Coordinating agent beliefs using the Bayesian&nbsp;Nash&nbsp;equilibrium. [Poster ↗](/_pages/data/poster-ECON.pdf)
 {: .featured-publications}
 
 <details class="more-publications" markdown="1">
