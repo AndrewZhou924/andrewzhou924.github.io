@@ -31,7 +31,7 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:site_name" content="{{ site.title | escape }}">
-<meta property="og:title" content="{{ site.title | escape }}">
+<meta property="og:title" content="{% if page.title and page.title != '' %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">

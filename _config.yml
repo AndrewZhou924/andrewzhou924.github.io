@@ -10,6 +10,7 @@ title                    : '"Andrew" Zhanke Zhou'
 description              : "Trustworthy machine reasoning with foundation models."
 repository               : "AndrewZhou924/andrewzhou924.github.io"
 url                      : "https://andrewzhou924.github.io"
+baseurl                  : ""
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -67,6 +68,9 @@ include:
   - files
 exclude:
   - docs
+  - _pages/about_backup_20250622.md
+  - _pages/backup.md
+  - _pages/template.md
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"

@@ -1,24 +1,26 @@
 ---
 permalink: /publications/
 title: "Publication details"
-excerpt: "Papers, code, slides, posters, and recordings by Zhanke (Andrew) Zhou."
+excerpt: "Papers, code, slides, posters, and recordings."
 author_profile: true
+mathjax: false
+legacy_scripts: false
 ---
 # Publication details
 
 [← Research topics](/#research)
 
 ## Core publications
-\* Co-first author, ✉️ Corresponding author.
+\* Equal contribution, † Team lead, ✉️ Corresponding author.
 
 Conference and journal papers appear below; [workshop papers](#workshop-papers) and [technical reports](#technical-reports) are listed separately. [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) provides the full publication record.
 
-<!-- Publication status checked against all 42 Scholar records on 2026-12-05: 28 conference/journal papers and 5 workshop papers. Existing media links are retained. Preprint years are not used as venue years. -->
+<!-- This is a selected record. Workshop papers and preprints are separate from conference/journal papers; preprint years are not used as venue years. -->
 
 
 <!-- CoDaPO -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/CoDaPO.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/CoDaPO.png' alt="CoDaPO overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 The Easy, the Hard, and the Learnable: Confidence and Difficulty-Adaptive Policy Optimization for LLM Reasoning.<br>
@@ -33,7 +35,7 @@ ICML 2026.
 
 <!-- Landscape of thoughts -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/Landscape.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/Landscape.png' alt="Landscape of Thoughts overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <!-- <img src='/_pages/data/poster-landscape.png' alt="sym" width="100%"></div></div> -->
 <div class='paper-box-text' markdown="1">
 
@@ -56,7 +58,7 @@ ICLR 2026.
 
 <!-- ICML 2025 AR-Bench -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/AR-Bench.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/AR-Bench.png' alt="AR-Bench overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?<br>
@@ -76,7 +78,7 @@ ICML 2025.
 <!-- NeurIPS 2024 - NoRa -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <img src='/_pages/data/figures/NoRa.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-NoRa.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-NoRa.png' alt="NoRa research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Can Language Models Perform Robust Reasoning in Chain-of-thought Prompting with Noisy Rationales?<br>
@@ -162,7 +164,7 @@ NeurIPS 2026.<br>
 
 <!-- Deliberate Evolution -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/DeliberateEvolution.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/DeliberateEvolution.png' alt="Deliberate Evolution overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Deliberate Evolution: Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs<br>
@@ -176,7 +178,7 @@ ICML 2026.
 
 <!-- RePO -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/RePO.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/RePO.png' alt="RePO overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Reference-Guided Policy Optimization for Molecular Optimization via LLM Reasoning.<br>
@@ -207,7 +209,7 @@ ICLR 2026.<br>
 <div class="paper-box-text" markdown="1">
 
 SATBench: Benchmarking LLMs' Logical Reasoning via Automated Puzzle Generation from SAT Formulas.<br>
-Anjiang Wei\*, Yuheng Wu\*, Yingjia Wan, Tarun Suresh, Huanmi Tan, **Zhanke Zhou**, Sanmi Koyejo, Ke Wang, Alex Aiken<br>
+Anjiang Wei\*✉️, Yuheng Wu\*, Yingjia Wan, Tarun Suresh, Huanmi Tan, **Zhanke Zhou**, Sanmi Koyejo, Ke Wang, Alex Aiken<br>
 EMNLP 2025.<br>
 [[paper]](https://aclanthology.org/2025.emnlp-main.1716/)
 [[code]](https://github.com/Anjiang-Wei/SATBench)
@@ -217,7 +219,7 @@ EMNLP 2025.<br>
 
 <!-- ICML 2025 ECON -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/ECON.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/ECON.png' alt="ECON overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium.<br>
@@ -237,7 +239,7 @@ ICML 2025.
 
 <!-- ICLR 2025 - G-effect -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/G-effect.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/G-effect.png' alt="G-effect overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Rethinking LLM Unlearning Objectives: A Gradient Perspective and Go Beyond.<br>
@@ -248,18 +250,17 @@ ICLR 2025.
 [[poster]](/_pages/data/poster-GEffect.pdf)
 <!-- [[EN-video]]() -->
 <!-- [[CN-video]]() -->
-[[CN-blog]](https://www.jiqizhixin.com/articles/2025-04-28-10)
 <!-- [[twitter]]() -->
 </div>
 </div>
 
 <!-- ICLR 2025 - NTTA -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/NTTA.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/NTTA.png' alt="NTTA overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Noisy Test-Time Adaptation in Vision-Language Models.<br>
-Chentao Cao, Zhun Zhong, **Zhanke Zhou**, Tongliang Liu, Yang Liu, Kun Zhang, Bo Han✉️<br>
+Chentao Cao, Zhun Zhong✉️, **Zhanke Zhou**, Tongliang Liu, Yang Liu, Kun Zhang, Bo Han✉️<br>
 ICLR 2025.
 [[paper]](https://arxiv.org/abs/2502.14604)
 [[code]](https://github.com/tmlr-group/ZS-NTTA)
@@ -267,7 +268,6 @@ ICLR 2025.
 [[poster]](/_pages/data/poster-NTTA.pdf)
 <!-- [[EN-video]]() -->
 <!-- [[CN-video]]() -->
-[[CN-blog]](https://www.jiqizhixin.com/articles/2024-07-01-16)
 <!-- [[twitter]]() -->
 </div>
 </div>
@@ -301,7 +301,7 @@ COLING 2025.<br>
 
 <!-- Cross-domain Finetuning -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/CoPA.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/CoPA.png' alt="CoPA overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Mind the Gap Between Prototypes and Images in Cross-domain Finetuning.<br>
@@ -319,18 +319,17 @@ NeurIPS 2024.
 <!-- ICML - EOE -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <img src='/_pages/data/figures/EOE.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-EOE.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-EOE.png' alt="EOE research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Envisioning Outlier Exposure by Large Language Models for Out-of-Distribution Detection.<br>
-Chentao Cao, Zhun Zhong, **Zhanke Zhou**, Yang Liu, Tongliang Liu, Bo Han✉️<br>
+Chentao Cao, Zhun Zhong✉️, **Zhanke Zhou**, Yang Liu, Tongliang Liu, Bo Han✉️<br>
 ICML 2024.
 [[paper]](https://arxiv.org/abs/2406.00806)
 [[code]](https://github.com/tmlr-group/EOE/)
 [[slides]](/_pages/data/slides-EOE.pdf)
 [[poster]](/_pages/data/poster-EOE.pdf)
 [[CN-video]](https://www.bilibili.com/video/BV1k4421X7zK?t=1272.0)
-[[CN-blog]](https://www.jiqizhixin.com/articles/2024-07-01-16)
 </div>
 </div>
 
@@ -338,7 +337,7 @@ ICML 2024.
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <div class="badge">ICLR 2024</div> -->
 <!-- <img src='/_pages/data/figures/one-shot-subgraph.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-one-shot-subgraph.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-one-shot-subgraph.png' alt="One-shot subgraph reasoning research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Less is More: One-shot Subgraph Reasoning on Large-scale Knowledge Graphs.<br>
@@ -357,7 +356,7 @@ ICLR 2024.
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <div class="badge">ICLR 2024</div> -->
 <!-- <img src='/_pages/data/figures/neural-atoms.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-neural-atoms.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-neural-atoms.png' alt="Neural Atoms research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Neural Atoms: Propagating Long-range Interaction in Molecular Graphs<br>
@@ -375,7 +374,7 @@ ICLR 2024.
 
 <!-- TMLR 2024 - Fairness Surrogate -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/fairness.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/fairness.png' alt="Fairness surrogate functions overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Understanding Fairness Surrogate Functions in Algorithmic Fairness.<br>
@@ -393,7 +392,7 @@ TMLR 2024.
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <div class="badge">NeurIPS 2023</div> -->
 <!-- <img src='/_pages/data/figures/RGIB.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-RGIB.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-RGIB.png' alt="RGIB research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Combating Bilateral Edge Noise for Robust Link Prediction.<br>
@@ -415,7 +414,7 @@ NeurIPS 2023.
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <div class="badge">ICML 2023</div> -->
 <!-- <img src='/_pages/data/figures/MCGRA.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-GRA.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-GRA.png' alt="Graph reconstruction attacks research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 On Strengthening and Defending Graph Reconstruction Attack with Markov Chain Approximation.<br>
@@ -436,10 +435,10 @@ ICML 2023.
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <div class="badge">KDD 2023</div> -->
 <!-- <img src='/_pages/data/figures/AdaProp.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/poster-AdaProp.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/poster-AdaProp.png' alt="AdaProp research poster" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Adaprop: Learning Adaptive Propagation for Graph Neural Network Based Knowledge Graph Reasoning.<br>
+AdaProp: Learning Adaptive Propagation for Graph Neural Network Based Knowledge Graph Reasoning.<br>
 Yongqi Zhang\*, **Zhanke Zhou\***, Quanming Yao✉️, Xiaowen Chu, Bo Han<br>
 KDD 2023.
 [[paper]](https://arxiv.org/abs/2205.15319.pdf)
@@ -455,7 +454,7 @@ KDD 2023.
 
 <!-- ACL 2022 - KGTuner -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/KGTuner.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/KGTuner.png' alt="KGTuner overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 KGTuner: Efficient Hyper-parameter Search for Knowledge Graph Learning.<br>
@@ -465,23 +464,23 @@ ACL 2022 (long paper).
 [[code]](https://github.com/LARS-research/KGTuner)
 [[slides]](/_pages/data/slides-KGTuner.pdf)
 [[poster]](/_pages/data/poster-KGTuner.pdf)
-[[EN-video]](https://www.youtube.com/watch?v=wSbJKPtUNjo/&t=1h52m)
+[[EN-video]](https://www.youtube.com/watch?v=wSbJKPtUNjo&t=1h52m)
 [[CN-blog]](https://mp.weixin.qq.com/s/Pt9j7Zm0ujVQHzt650zYvA)<br>
 </div>
 </div>
 
 ## Workshop papers
 {: #workshop-papers}
-{: #workshop-papers}
 
-<!-- Scholar: g5m5HwL7SMYC; use the Scholar workshop record, not the differently titled ICLR workshop version. -->
+<!-- ICML 2026 workshop version; distinct from the earlier, differently titled ICLR workshop paper. -->
 <div class="paper-box paper-box--text-only">
 <div class="paper-box-text" markdown="1">
 
 Learning to Evolve: Open-ended Molecular Optimization with Progress-shaped RL.<br>
 Xuan Li, **Zhanke Zhou**, Zongze Li, Jiangchao Yao, Tongliang Liu, Bo Han<br>
 ICML 2026 · 3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents.<br>
-[[Scholar]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)
+[[workshop]](https://icml.cc/virtual/2026/82445)
+[[paper]](https://openreview.net/forum?id=qEe4ypDaQp)
 
 </div>
 </div>
@@ -505,9 +504,10 @@ ICML 2026 · 3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents.<b
 <div class="paper-box-text" markdown="1">
 
 VeriBench: End-to-End Formal Verification Benchmark for AI Code Generation in Lean 4.<br>
-Brando Miranda, **Zhanke Zhou**, Allen Nie, et al.<br>
+Brando Miranda✉️, **Zhanke Zhou**, Allen Nie, et al.<br>
 ICML 2025 · 2nd AI for Math Workshop.<br>
-[[Scholar]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)
+[[workshop]](https://icml.cc/virtual/2025/52376)
+[[paper]](https://openreview.net/forum?id=rWkGFmnSNl)
 
 </div>
 </div>
@@ -516,7 +516,7 @@ ICML 2025 · 2nd AI for Math Workshop.<br>
 <!-- DeepInception -->
 <div class='paper-box'><div class='paper-box-image'><div>
 <!-- <img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div> -->
-<img src='/_pages/data/figures/DeepInception.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/DeepInception.png' alt="DeepInception overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 DeepInception: Hypnotize Large Language Model to Be Jailbreaker.<br>
@@ -535,15 +535,14 @@ NeurIPS 2024 SafeGenAI Workshop.
 
 ## Technical reports and preprints
 {: #technical-reports}
-{: #technical-reports}
 
 <!-- AlphaApollo -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/AlphaApollo.png' alt="AlphaApollo system overview" width="100%"></div></div>
+<img src='/_pages/data/figures/AlphaApollo.png' alt="AlphaApollo system overview" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 AlphaApollo: A System for Deep Agentic Reasoning.<br>
-**Zhanke Zhou**, Chentao Cao, Xiao Feng, Xuan Li, Zongze Li, Xiangyu Lu, Jiangchao Yao,<br>
+**Zhanke Zhou†**, Chentao Cao\*, Xiao Feng\*, Xuan Li\*, Zongze Li\*, Xiangyu Lu\*, Jiangchao Yao\*,<br>
 Weikai Huang, Tian Cheng, Jianghangfan Zhang, Tangyu Jiang, Linrui Xu, Yiming Zheng,<br>
 Brando Miranda, Tongliang Liu, Sanmi Koyejo, Masashi Sugiyama, Bo Han✉️<br>
 arXiv:2510.06261. Technical report.
@@ -561,11 +560,11 @@ arXiv:2510.06261. Technical report.
 
 <!-- AlphaDiana -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/AlphaDiana.png' alt="AlphaDiana system overview" width="100%"></div></div>
+<img src='/_pages/data/figures/AlphaDiana.png' alt="AlphaDiana system overview" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks.<br>
-**Zhanke Zhou**, Zongze Li, Weikai Huang, Xuan Li, Chentao Cao, Xiao Feng, Xiangyu Lu,<br>
+**Zhanke Zhou†**, Zongze Li\*, Weikai Huang\*, Xuan Li\*, Chentao Cao\*, Xiao Feng, Xiangyu Lu,<br>
 Jinbo Hu, Yi Xie, Nico Pelleriti, Shiyang Liu, Menghan Lu, Max Zimmer, Brando Miranda,<br>
 Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️<br>
 arXiv:2610.20675. Technical report.
@@ -578,7 +577,7 @@ arXiv:2610.20675. Technical report.
 
 <!-- Arxiv 2024 - Model Inversion Attacks -->
 <div class='paper-box'><div class='paper-box-image'><div>
-<img src='/_pages/data/figures/MIA-survey.png' alt="sym" width="100%"></div></div>
+<img src='/_pages/data/figures/MIA-survey.png' alt="Model inversion attacks survey overview figure" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Model Inversion Attacks: A Survey of Approaches and Countermeasures.<br>
