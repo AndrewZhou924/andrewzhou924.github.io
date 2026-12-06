@@ -8,6 +8,13 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  // Apply a saved preference before paint; otherwise CSS follows the system.
+  try {
+    var savedTheme = localStorage.getItem('profile-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      document.documentElement.dataset.theme = savedTheme;
+    }
+  } catch (error) { /* System appearance remains available without storage. */ }
 </script>
 
 <!-- For all browsers -->
