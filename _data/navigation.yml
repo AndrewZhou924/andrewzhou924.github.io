@@ -1,11 +1,11 @@
 main:
   - title: "About"
     url: "/#about-me"
+  - title: "Join us"
+    url: "/#collaborations"
   - title: "Systems"
     url: "/#alpha-systems"
   - title: "Research"
     url: "/#research"
-  - title: "Join us"
-    url: "/#collaborations"
   - title: "More"
     url: "/#more"

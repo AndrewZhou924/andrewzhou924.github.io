@@ -13,8 +13,11 @@ redirect_from:
 {: #about-me .profile-title}
 
 I study **trustworthy machine reasoning with foundation models**, from reliable problem solving&nbsp;to&nbsp;scientific&nbsp;discovery.
+{: .profile-intro}
 
-I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/). Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
+I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
+
+Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), <span class="date-range">Jan–Jul 2025</span>), working with [Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), <span class="date-range">Jan 2021–May 2024</span>), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and [Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
 <section class="hiring-callout" id="collaborations" aria-labelledby="hiring-title">
   <h2 id="hiring-title"><a class="hiring-callout__group" href="https://bhanml.github.io/group.html">Join the TMLR Group <span aria-hidden="true">↗</span></a></h2>
@@ -24,6 +27,12 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
 
 ## Alpha systems
 {: #alpha-systems}
+
+<ul class="alpha-intro">
+  <li><strong><a href="https://alphaapollo.org/">AlphaApollo</a></strong> solves tasks with foundation models, tools, skills, and memory.</li>
+  <li><strong><a href="https://alphadiana.org/">AlphaDiana</a></strong> independently evaluates results, diagnoses failures, and measures cost.</li>
+  <li><strong><a href="https://alphahebe.org/">AlphaHebe</a></strong> uses this feedback to test and select model or workflow updates for future runs.</li>
+</ul>
 
 {% include alpha-loop.html %}
 
@@ -66,7 +75,7 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 {: .featured-publications}
 
 <details class="more-publications" markdown="1">
-<summary>More in this topic</summary>
+<summary>More in this topic <span class="more-publications__count">6 papers</span></summary>
 
 - [Multi-agent Communication (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2610.03769)： Explaining when compressed messages help multi-agent decisions and when raw&nbsp;context&nbsp;works&nbsp;better.
 - [Multi-token Prediction (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2611.31966)： Improving multi-token prediction with complementary supervision from full&nbsp;and&nbsp;masked&nbsp;contexts.
@@ -107,7 +116,7 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 {: .featured-publications}
 
 <details class="more-publications" markdown="1">
-<summary>More in this topic</summary>
+<summary>More in this topic <span class="more-publications__count">8 papers</span></summary>
 
 - [SATBench (EMNLP&nbsp;2025)](https://aclanthology.org/2025.emnlp-main.1716/)： Evaluating logical reasoning with automatically generated SAT puzzles&nbsp;of&nbsp;controllable&nbsp;difficulty.
 - [VeriBench (ICML&nbsp;2025 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)： Evaluating end-to-end code verification through Lean 4 programs, tests,&nbsp;specifications,&nbsp;and&nbsp;proofs.
@@ -150,7 +159,7 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 {: .featured-publications}
 
 <details class="more-publications" markdown="1">
-<summary>More in this topic</summary>
+<summary>More in this topic <span class="more-publications__count">5 papers</span></summary>
 
 - [Deliberate Evolution (ICML&nbsp;2026)](https://arxiv.org/abs/2606.04360)： Improving symbolic regression through adaptive search, analytical tools,&nbsp;and&nbsp;reflective&nbsp;memory.
 - [Physics Reasoner (COLING&nbsp;2025)](https://aclanthology.org/2025.coling-main.747/)： Combining formula retrieval with checklists to guide LLM reasoning&nbsp;on&nbsp;physics&nbsp;problems.
@@ -170,40 +179,42 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 
 ### Awards
 
-- *2026.06*, Best Poster Award by COMP of HKBU.
-- *2025.10*, Top Reviewer of NeurIPS.
-- *2025.03*, Madam Hui Tang Shing Yan Fellowship (only two awardees in HKBU).
-- *2024.11*, Research Performance Award by COMP of HKBU.
-- *2024.10*, Excellent Research Gold Award of TMLR Group.
-- *2024.06*, Best Poster Award by COMP of HKBU.
-- *2024.05*, Best Research Performance Award by COMP of HKBU.
-- *2023.11*, Research Excellence Award by COMP of HKBU.
-- *2021.06*, Honorary degree of HUST (Top 2%, highest honour for undergrad).
-- *2021.06*, Outstanding Graduate Award of HUST.
+- *2026.06* Best Poster Award by COMP of HKBU.
+- *2025.10* Top Reviewer of NeurIPS.
+- *2025.03* Madam Hui Tang Shing Yan Fellowship (only two awardees in HKBU).
+- *2024.11* Research Performance Award by COMP of HKBU.
+- *2024.10* Excellent Research Gold Award of TMLR Group.
+- *2024.06* Best Poster Award by COMP of HKBU.
+- *2024.05* Best Research Performance Award by COMP of HKBU.
+- *2023.11* Research Excellence Award by COMP of HKBU.
+- *2021.06* Honorary degree of HUST (Top 2%, highest honour for undergrad).
+- *2021.06* Outstanding Graduate Award of HUST.
+{: .career-list}
 
 ### Talks
 
-- *2026.12*, Trustworthy and Efficient Machine Reasoning with Foundation Models, Tutorial at ACML 2026, Melbourne.
+- *2026.12* Trustworthy and Efficient Machine Reasoning with Foundation Models, Tutorial at ACML 2026, Melbourne.
 [[Website]](https://trustworthy-machine-reasoning.github.io/acml26-tutorial.html)
-- *2026.06*, Trustworthy and Efficient Machine Reasoning with Foundation Models
+- *2026.06* Trustworthy and Efficient Machine Reasoning with Foundation Models
 Tutorial at PAKDD 2026, Hong Kong. 
 [[Website]](https://trustworthy-machine-reasoning.github.io/pakdd26-tutorial.html)
-- *2026.06*, Trustworthy Reasoning with Foundation Models: Robustness, Autonomy, and Interpretability, Doctoral Consortium at PAKDD 2026. 
-- *2026.04*, Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models, @AI Time, Online.
-- *2026.03*, Towards Trustworthy Agentic Reasoning: Methodology, Evaluation, and Applications, @KiMI lab, HKUST (GZ).
-- *2026.01*, Trustworthy Machine Reasoning with Foundation Models, Tutorial at AAAI 2026, Singapore. 
+- *2026.06* Trustworthy Reasoning with Foundation Models: Robustness, Autonomy, and Interpretability, Doctoral Consortium at PAKDD 2026.
+- *2026.04* Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models, @AI Time, Online.
+- *2026.03* Towards Trustworthy Agentic Reasoning: Methodology, Evaluation, and Applications, @KiMI lab, HKUST (GZ).
+- *2026.01* Trustworthy Machine Reasoning with Foundation Models, Tutorial at AAAI 2026, Singapore.
 [[Website]](https://trustworthy-machine-reasoning.github.io/aaai26-tutorial.html)
 [[Slides]](https://trustworthy-machine-reasoning.github.io/AAAI2026Tutorial-TH10-slides-20260120-v6.pdf)
-- *2025.10*, Towards Trustworthy Reasoning Agents: Understanding, Learning, and Systematizing, @LARS Group, THU.
-- *2025.07*, Towards Trustworthy Machine Reasoning: Noisy Rationales, Incomplete Information, and Interpretability, @Rose ML Lab, UCSD.
-- *2025.06*, Can Large Language Models Ask the Right Questions under Incomplete Information?, @AI Time, Online.
+- *2025.10* Towards Trustworthy Reasoning Agents: Understanding, Learning, and Systematizing, @LARS Group, THU.
+- *2025.07* Towards Trustworthy Machine Reasoning: Noisy Rationales, Incomplete Information, and Interpretability, @Rose ML Lab, UCSD.
+- *2025.06* Can Large Language Models Ask the Right Questions under Incomplete Information?, @AI Time, Online.
 [[Video]](https://www.bilibili.com/video/BV1i4KozXETv/?t=0)
-- *2024.11*, Seminar on Trustworthy Machine Learning and Foundation Models @AI Time, Online.
+- *2024.11* Seminar on Trustworthy Machine Learning and Foundation Models @AI Time, Online.
 [[Video]](https://www.bilibili.com/video/BV1vaUNYTEr3/?t=4700)
-- *2023.11*, Seminar on Trustworthy Machine Learning with Imperfect Data @TechBeat, Online.
+- *2023.11* Seminar on Trustworthy Machine Learning with Imperfect Data @TechBeat, Online.
 [[Video]](https://www.bilibili.com/video/BV1cQ4y1x76L/?t=4490)
-- *2023.11*, Youth PhD Talk on Trustworthy Machine Learning @AI Time, Online.
+- *2023.11* Youth PhD Talk on Trustworthy Machine Learning @AI Time, Online.
 [[Video]](https://www.bilibili.com/video/BV1ag4y1Q7ye/?t=7945)
+{: .career-list}
 
 ### Services
 
