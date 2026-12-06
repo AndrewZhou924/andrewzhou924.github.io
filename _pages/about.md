@@ -29,9 +29,9 @@ Previously, I was a visiting student at **Stanford University** ([STAIR Lab](htt
 {: #alpha-systems}
 
 <ul class="alpha-intro">
-  <li><strong><a href="https://alphaapollo.org/">AlphaApollo</a></strong> solves tasks with foundation models, tools, skills, and memory.</li>
-  <li><strong><a href="https://alphadiana.org/">AlphaDiana</a></strong> independently evaluates results, diagnoses failures, and measures cost.</li>
-  <li><strong><a href="https://alphahebe.org/">AlphaHebe</a></strong> uses this feedback to test and select model or workflow updates for future runs.</li>
+  <li><strong><a href="https://alphaapollo.org/">AlphaApollo</a></strong> solves tasks with foundation models, tools, skills, and memory. <a href="https://github.com/tmlr-group/AlphaApollo" aria-label="AlphaApollo code">[code]</a></li>
+  <li><strong><a href="https://alphadiana.org/">AlphaDiana</a></strong> independently evaluates results, diagnoses failures, and measures cost. <a href="https://github.com/tmlr-group/AlphaDiana" aria-label="AlphaDiana code">[code]</a></li>
+  <li><strong><a href="https://alphahebe.org/">AlphaHebe</a></strong> uses this feedback to test and select model or workflow updates for future runs. <a href="https://github.com/tmlr-group/AlphaHebe" aria-label="AlphaHebe code">[code]</a></li>
 </ul>
 
 {% include alpha-loop.html %}
