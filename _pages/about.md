@@ -171,7 +171,7 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 
 </section>
 
-[Publication details, code, slides, and recordings](/publications/) · [Full record on Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en)
+[Selected Publications: papers, code, slides, and talks](/publications/) · [Full record on Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en)
 {: .publication-resources}
 
 ## More about my work

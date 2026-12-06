@@ -1,0 +1,23 @@
+{% assign publication = include.publication %}
+{% assign title_level = include.title_level | default: 3 %}
+<article class="publication-entry{% if publication.figure %} publication-entry--illustrated{% endif %}" id="pub-{{ publication.id }}" aria-labelledby="pub-{{ publication.id }}-title">
+  <div class="publication-entry__body">
+    <p class="publication-entry__meta"><span>{{ publication.short_title | escape }}</span> <span class="publication-entry__venue">{{ publication.venue | escape }}</span></p>
+    <h{{ title_level }} class="publication-entry__title" id="pub-{{ publication.id }}-title"><a href="{{ publication.paper | escape }}">{{ publication.title | escape }}</a></h{{ title_level }}>
+    <p class="publication-entry__authors">
+      {% assign authors = publication.authors | split: ", " %}
+      {% for author in authors %}<span class="publication-entry__author">{{ author | replace: '✉️', '✉' | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% unless forloop.last %},{% endunless %}</span> {% endfor %}
+    </p>
+    <ul class="publication-entry__links" aria-label="Resources for {{ publication.short_title | escape }}">
+      {% for resource in publication.links %}
+        <li><a href="{{ resource.url | relative_url | escape }}">{{ resource.label | escape }}</a></li>
+      {% endfor %}
+      {% if publication.figure %}<li><a href="{{ publication.figure | relative_url | escape }}">Figure</a></li>{% endif %}
+    </ul>
+  </div>
+  {% if publication.figure %}
+  <a class="publication-entry__figure" href="{{ publication.figure | relative_url | escape }}" aria-label="{{ publication.short_title | escape }}: view full figure">
+    <img src="{{ publication.preview | default: publication.figure | relative_url | escape }}" alt="{{ publication.figure_alt | escape }}" loading="lazy" decoding="async">
+  </a>
+  {% endif %}
+</article>
