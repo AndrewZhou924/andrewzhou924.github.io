@@ -1,8 +1,8 @@
-<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
-<script src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ asset_version }}"></script>
+<script src="{{ '/assets/js/navigation.js' | relative_url }}?v={{ asset_version }}"></script>
 
 {% if page.legacy_scripts != false %}
-<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/main.min.js' | relative_url }}?v={{ asset_version }}"></script>
 {% include fetch_google_scholar_stats.html %}
 {% endif %}
 

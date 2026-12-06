@@ -2,6 +2,9 @@
 layout: compress
 ---
 
+{% comment %}One cache version per build, shared by every page's local CSS and JS.{% endcomment %}
+{% assign asset_version = site.time | date: '%s' %}
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
