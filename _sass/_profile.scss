@@ -146,8 +146,6 @@
     .hiring-callout__contact:hover { background: var(--profile-link-hover); color: var(--hiring-button-text); text-decoration: underline; }
     .hiring-callout__group { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 14px; }
   }
-  .career-details { border-bottom: 1px solid var(--profile-border); }
-  .career-details summary { font-weight: 600; padding: 12px 0; }
   .paper-box { border-color: var(--profile-border); gap: 20px; align-items: start; }
   .paper-box .paper-box-image { max-width: 120px; width: 120px; min-width: 0; }
   .paper-box .paper-box-image img { box-shadow: none; }

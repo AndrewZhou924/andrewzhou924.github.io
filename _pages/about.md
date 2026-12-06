@@ -213,8 +213,7 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 ## More about my work
 {: #more}
 
-<details class="career-details" markdown="1">
-<summary>Awards</summary>
+### Awards
 
 - *2026.06*, Best Poster Award by COMP of HKBU.
 - *2025.10*, Top Reviewer of NeurIPS.
@@ -227,10 +226,7 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 - *2021.06*, Honorary degree of HUST (Top 2%, highest honour for undergrad).
 - *2021.06*, Outstanding Graduate Award of HUST.
 
-</details>
-
-<details class="career-details" markdown="1">
-<summary>Talks</summary>
+### Talks
 
 - *2026.12*, Trustworthy and Efficient Machine Reasoning with Foundation Models, Tutorial at ACML 2026, Melbourne.
 [[Website]](https://trustworthy-machine-reasoning.github.io/acml26-tutorial.html)
@@ -254,21 +250,13 @@ Tutorial at PAKDD 2026, Hong Kong.
 - *2023.11*, Youth PhD Talk on Trustworthy Machine Learning @AI Time, Online.
 [[Video]](https://www.bilibili.com/video/BV1ag4y1Q7ye/?t=7945)
 
-</details>
-
-<details class="career-details" markdown="1">
-<summary>Services</summary>
+### Services
 
 - Conference Reviewer for NeurIPS, ICML, ICLR, AISTATS, ACML, AAAI, IJCAI, COLM, ARR, CIKM, SIGKDD.
 - Journal Reviewer for TPAMI, TMLR, NEUNET, TNNLS, TKDE.
 
-</details>
-
-<details class="career-details" markdown="1">
-<summary>Teaching</summary>
+### Teaching
 
 - Speaker for Master of Technology Entrepreneurship (MTE), PolyU.
 - Teaching Assistant for COMP7250: Machine Learning, HKBU.
 - Teaching Assistant for COMP7070: Advanced Topics in Artificial Intelligence and Machine Learning, HKBU.
-
-</details>
