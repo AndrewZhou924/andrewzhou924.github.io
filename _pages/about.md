@@ -25,38 +25,7 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
 ## Alpha systems
 {: #alpha-systems}
 
-**Reason → Measure → Improve.** Task execution, evaluation, and improvement form a&nbsp;continuous&nbsp;feedback&nbsp;loop.
-
-<div class="alpha-systems">
-  <section class="alpha-system alpha-system--apollo" aria-labelledby="alpha-apollo-title">
-    <div class="alpha-system__heading">
-      <img src="/images/alpha/alphaapollo-logo.svg" alt="" width="44" height="44">
-      <div><p class="alpha-system__role">Reason</p><h3 id="alpha-apollo-title"><a href="https://alphaapollo.org/">AlphaApollo</a></h3></div>
-    </div>
-    <p>Solves reasoning tasks with models, tools,&nbsp;skills,&nbsp;and&nbsp;memory.</p>
-  </section>
-  <section class="alpha-system alpha-system--diana" aria-labelledby="alpha-diana-title">
-    <div class="alpha-system__heading">
-      <img src="/images/alpha/alphadiana-logo.svg" alt="" width="44" height="44">
-      <div><p class="alpha-system__role">Measure</p><h3 id="alpha-diana-title"><a href="https://alphadiana.org/">AlphaDiana</a></h3></div>
-    </div>
-    <p>Measures agent capabilities, failures, and costs on tasks&nbsp;with&nbsp;verifiable&nbsp;answers.</p>
-  </section>
-  <section class="alpha-system alpha-system--hebe" aria-labelledby="alpha-hebe-title">
-    <div class="alpha-system__heading">
-      <img src="/images/alpha/alphahebe-logo.svg" alt="" width="44" height="44">
-      <div><p class="alpha-system__role">Improve</p><h3 id="alpha-hebe-title"><a href="https://alphahebe.org/">AlphaHebe</a></h3></div>
-    </div>
-    <p>Proposes, tests, and selects model and harness updates within&nbsp;a&nbsp;defined&nbsp;budget.</p>
-  </section>
-</div>
-
-<picture class="profile-figure">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="/images/alpha/alpha-systems-loop-mobile-dark.png">
-  <source media="(max-width: 640px)" srcset="/images/alpha/alpha-systems-loop-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="/images/alpha/alpha-systems-loop-dark.png">
-  <img src="/images/alpha/alpha-systems-loop.png" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory. AlphaDiana measures verifier scores, failures, and resource use. AlphaHebe proposes, evaluates, and selects model or harness updates for the next run." loading="lazy" decoding="async" width="1440">
-</picture>
+{% include alpha-loop.html %}
 
 ## Research topics
 {: #research}

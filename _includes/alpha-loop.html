@@ -1,0 +1,71 @@
+<!-- Role and interface descriptions checked 2026-12-06 against alphaapollo.org,
+     alphadiana.org, and tmlr-group/AlphaHebe README (blob efd073616bb3893ccbf4dc70fa5349c849e226be). -->
+<figure class="alpha-loop" aria-labelledby="alpha-loop-caption">
+  <figcaption id="alpha-loop-caption">A self-improvement loop</figcaption>
+  <div class="alpha-loop__diagram">
+    <p class="alpha-loop__input">Task, domain &amp; budget <span aria-hidden="true">↓</span></p>
+    <div class="alpha-loop__flow">
+      <section class="alpha-loop__node alpha-loop__node--apollo" aria-labelledby="alpha-apollo-title">
+        <div class="alpha-loop__identity">
+          <img src="/images/alpha/alphaapollo-logo.svg" alt="" width="44" height="44">
+          <div><p class="alpha-loop__verb">Reason</p><h3 id="alpha-apollo-title"><a href="https://alphaapollo.org/">AlphaApollo <span aria-hidden="true">↗</span></a></h3></div>
+        </div>
+        <p class="alpha-loop__role">Execute the task</p>
+        <div class="alpha-loop__mechanism">
+          <p class="alpha-loop__context">Model + harness</p>
+          <p class="alpha-loop__steps"><span>Plan</span><i aria-hidden="true">→</i><span>Act</span><i aria-hidden="true">→</i><span>Check</span></p>
+          <p class="alpha-loop__retry"><span aria-hidden="true">↺</span> Refine within this task</p>
+          <p class="alpha-loop__detail">Tools · skills · memory</p>
+        </div>
+        <p class="alpha-loop__output"><span>Produces</span>Results &amp; execution traces</p>
+      </section>
+
+      <div class="alpha-loop__edge alpha-loop__edge--evidence" aria-hidden="true">
+        <span>Results <br>&amp; traces</span><svg viewBox="0 0 40 16" width="40" height="16"><path d="M1 8H36m-6-5 6 5-6 5"/></svg>
+      </div>
+
+      <section class="alpha-loop__node alpha-loop__node--diana" aria-labelledby="alpha-diana-title">
+        <div class="alpha-loop__identity">
+          <img src="/images/alpha/alphadiana-logo.svg" alt="" width="44" height="44">
+          <div><p class="alpha-loop__verb">Measure</p><h3 id="alpha-diana-title"><a href="https://alphadiana.org/">AlphaDiana <span aria-hidden="true">↗</span></a></h3></div>
+        </div>
+        <p class="alpha-loop__role">Evaluate independently</p>
+        <div class="alpha-loop__mechanism">
+          <p class="alpha-loop__context">Model × harness × benchmark</p>
+          <ul class="alpha-loop__checks">
+            <li>Task correctness</li>
+            <li>Failures &amp; component effects</li>
+            <li>Tokens, time &amp; cost</li>
+          </ul>
+        </div>
+        <p class="alpha-loop__output"><span>Produces</span>Scores &amp; diagnostic feedback</p>
+      </section>
+
+      <div class="alpha-loop__edge alpha-loop__edge--feedback" aria-hidden="true">
+        <span>Feedback</span><svg viewBox="0 0 40 16" width="40" height="16"><path d="M1 8H36m-6-5 6 5-6 5"/></svg>
+      </div>
+
+      <section class="alpha-loop__node alpha-loop__node--hebe" aria-labelledby="alpha-hebe-title">
+        <div class="alpha-loop__identity">
+          <img src="/images/alpha/alphahebe-logo.svg" alt="" width="44" height="44">
+          <div><p class="alpha-loop__verb">Improve</p><h3 id="alpha-hebe-title"><a href="https://alphahebe.org/">AlphaHebe <span aria-hidden="true">↗</span></a></h3></div>
+        </div>
+        <p class="alpha-loop__role">Update future runs</p>
+        <div class="alpha-loop__mechanism">
+          <dl class="alpha-loop__targets">
+            <div><dt>Model</dt><dd>SFT · DPO · RL</dd></div>
+            <div><dt>Harness</dt><dd>Prompts · skills · workflows</dd></div>
+          </dl>
+          <p class="alpha-loop__selection">Propose → Test → Select</p>
+          <p class="alpha-loop__budget">Within an optimization budget</p>
+        </div>
+        <p class="alpha-loop__output"><span>Produces</span>Versioned updates</p>
+      </section>
+    </div>
+
+    <div class="alpha-loop__return">
+      <span class="alpha-loop__return-path" aria-hidden="true"></span>
+      <p><strong>Selected version</strong><span>Model or harness updates for Apollo’s next run</span></p>
+    </div>
+  </div>
+</figure>
