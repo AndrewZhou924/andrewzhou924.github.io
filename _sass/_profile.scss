@@ -1,10 +1,10 @@
-/* Warm neutrals share the same accents in both appearance modes. */
+/* Neutral text and restrained blue accents in both appearance modes. */
 @mixin profile-dark-colors {
-  --profile-bg: #1c1b19; --profile-surface: #292724; --profile-card: #242321;
-  --profile-text: #efeae3; --profile-muted: #b8afa4; --profile-border: #403c36;
-  --profile-link: #cbbba7; --profile-link-hover: #f0e0cc; --profile-underline: #7d6e5b;
-  --profile-focus: #ddc7ac; --profile-selection-bg: #594b3b; --profile-selection-text: #fff8ef;
-  --hiring-bg: #2d2821; --hiring-border: #6e5d42; --hiring-accent: #e0c397;
+  --profile-bg: #1b1d21; --profile-surface: #25282e; --profile-card: #22252b;
+  --profile-text: #e7ebf0; --profile-muted: #aeb7c3; --profile-border: #3a414c;
+  --profile-link: #9bbdde; --profile-link-hover: #c6dcf0; --profile-underline: #587693;
+  --profile-focus: #a8c9eb; --profile-selection-bg: #314a63; --profile-selection-text: #f3f6fa;
+  --hiring-bg: #212c38; --hiring-border: #405c76; --hiring-accent: #a5c8e8;
   --apollo: #dda0a4; --diana: #9db7ce; --hebe: #a2c0ab;
   --figure-bg: #101010;
   // Paper diagrams: white becomes charcoal, black labels become light, hues stay recognizable.
@@ -14,21 +14,21 @@
 
 .profile-site {
   --profile-header-height: 65px;
-  --profile-bg: #fefcfa;
-  --profile-surface: #f6f2ed;
+  --profile-bg: #fbfcfd;
+  --profile-surface: #f2f5f8;
   --profile-card: #fff;
-  --profile-text: #24292e;
-  --profile-muted: #706960;
-  --profile-border: #e4ddd4;
-  --profile-link: #75614d;
-  --profile-link-hover: #4f3d2b;
-  --profile-underline: #c3b5a5;
-  --profile-focus: #856746;
-  --profile-selection-bg: #e7dbc9;
-  --profile-selection-text: #24292e;
-  --hiring-bg: #f6efe4;
-  --hiring-border: #ddcfb9;
-  --hiring-accent: #6e512a;
+  --profile-text: #27313d;
+  --profile-muted: #5e6977;
+  --profile-border: #dce2e9;
+  --profile-link: #365e86;
+  --profile-link-hover: #244565;
+  --profile-underline: #9db2c8;
+  --profile-focus: #426f9b;
+  --profile-selection-bg: #dae7f4;
+  --profile-selection-text: #1f2937;
+  --hiring-bg: #edf3f9;
+  --hiring-border: #b9cce0;
+  --hiring-accent: #345f88;
   --apollo: #9d4b54;
   --diana: #466784;
   --hebe: #46705a;
