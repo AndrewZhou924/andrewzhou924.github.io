@@ -13,7 +13,9 @@
         <p class="alpha-loop__role">Execute the task</p>
         <div class="alpha-loop__mechanism">
           <p class="alpha-loop__context">Model + harness</p>
-          <p class="alpha-loop__steps"><span>Plan</span><i aria-hidden="true">→</i><span>Act</span><i aria-hidden="true">→</i><span>Check</span></p>
+          <ol class="alpha-loop__steps" aria-label="Apollo task execution">
+            <li>Plan</li><li>Act</li><li>Check</li>
+          </ol>
           <p class="alpha-loop__retry"><span aria-hidden="true">↺</span> Refine within this task</p>
           <p class="alpha-loop__detail">Tools · skills · memory</p>
         </div>
@@ -21,7 +23,7 @@
       </section>
 
       <div class="alpha-loop__edge alpha-loop__edge--evidence" aria-hidden="true">
-        <span>Results <br>&amp; traces</span><svg viewBox="0 0 40 16" width="40" height="16"><path d="M1 8H36m-6-5 6 5-6 5"/></svg>
+        <span>Results &amp; traces</span><svg viewBox="0 0 40 16" width="40" height="16"><path d="M1 8H36m-6-5 6 5-6 5"/></svg>
       </div>
 
       <section class="alpha-loop__node alpha-loop__node--diana" aria-labelledby="alpha-diana-title">
@@ -32,6 +34,9 @@
         <p class="alpha-loop__role">Evaluate independently</p>
         <div class="alpha-loop__mechanism">
           <p class="alpha-loop__context">Model × harness × benchmark</p>
+          <ol class="alpha-loop__steps" aria-label="Diana independent evaluation">
+            <li>Verify</li><li>Diagnose</li><li>Profile</li>
+          </ol>
           <ul class="alpha-loop__checks">
             <li>Task correctness</li>
             <li>Failures &amp; component effects</li>
@@ -52,12 +57,14 @@
         </div>
         <p class="alpha-loop__role">Update future runs</p>
         <div class="alpha-loop__mechanism">
+          <p class="alpha-loop__context">Within an optimization budget</p>
+          <ol class="alpha-loop__steps" aria-label="Hebe version improvement">
+            <li>Propose</li><li>Test</li><li>Select</li>
+          </ol>
           <dl class="alpha-loop__targets">
             <div><dt>Model optimization</dt><dd>SFT · DPO · RL</dd></div>
             <div><dt>Harness optimization</dt><dd>Prompts · skills · workflows</dd></div>
           </dl>
-          <p class="alpha-loop__selection">Propose → Test → Select</p>
-          <p class="alpha-loop__budget">Within an optimization budget</p>
         </div>
         <p class="alpha-loop__output"><span>Produces</span>Versioned updates</p>
       </section>
