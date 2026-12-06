@@ -1,0 +1,67 @@
+name: Sync website source
+
+on:
+  push:
+  workflow_dispatch:
+
+# The source is public; only the dedicated destination deploy key needs access.
+permissions: {}
+
+concurrency:
+  group: website-source-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'AndrewZhou924/andrewzhou924.github.io'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Sync and verify branches and tags
+        shell: bash
+        env:
+          MIRROR_SSH_PRIVATE_KEY: ${{ secrets.WEBSITE_SOURCE_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$MIRROR_SSH_PRIVATE_KEY" ]]; then
+            echo '::error::The WEBSITE_SOURCE_SSH_KEY repository secret is missing.'
+            exit 1
+          fi
+
+          umask 077
+          sync_workdir="$(mktemp -d "${RUNNER_TEMP}/website-source-sync.XXXXXX")"
+          deploy_key="${sync_workdir}/deploy_key"
+          trap 'rm -f "$deploy_key"' EXIT
+          printf '%s\n' "$MIRROR_SSH_PRIVATE_KEY" > "$deploy_key"
+          unset MIRROR_SSH_PRIVATE_KEY
+
+          # Pinned to GitHub's published Ed25519 host key, not a live keyscan.
+          # https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
+          cat > "${sync_workdir}/known_hosts" <<'KNOWN_HOSTS'
+          github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+          KNOWN_HOSTS
+          export GIT_SSH_COMMAND="ssh -F /dev/null -i \"${deploy_key}\" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=\"${sync_workdir}/known_hosts\""
+
+          # Fetch current source refs, so queued runs always synchronize the latest state.
+          git clone --bare \
+            https://github.com/AndrewZhou924/andrewzhou924.github.io.git \
+            "${sync_workdir}/repository.git"
+          cd "${sync_workdir}/repository.git"
+
+          # Preserve the original commits. Divergent history fails instead of being overwritten.
+          git push --atomic git@github.com:AndrewZhou924/website-source.git \
+            'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*'
+
+          git for-each-ref --format='%(objectname)%09%(refname)' refs/heads refs/tags \
+            | LC_ALL=C sort > "${sync_workdir}/expected-refs"
+          git ls-remote --refs git@github.com:AndrewZhou924/website-source.git \
+            'refs/heads/*' 'refs/tags/*' \
+            | LC_ALL=C sort > "${sync_workdir}/actual-refs"
+          diff -u "${sync_workdir}/expected-refs" "${sync_workdir}/actual-refs"
+
+          {
+            echo '### Website source synchronized'
+            echo
+            echo 'All source branches and tags match AndrewZhou924/website-source.'
+            echo 'Original commit SHAs are preserved; Pages settings are untouched.'
+          } >> "$GITHUB_STEP_SUMMARY"
