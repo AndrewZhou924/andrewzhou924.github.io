@@ -1,0 +1,11 @@
+<article class="research-card">
+  <a class="research-card__figure" href="{{ include.figure }}" target="_blank" rel="noopener" aria-label="{{ include.title }}: view full figure (opens in a new tab)">
+    <div class="research-card__image"><img src="{{ include.preview }}" alt="{{ include.alt }}" width="{{ include.width }}" height="{{ include.height }}" loading="lazy" decoding="async"></div>
+    <span class="research-card__zoom" aria-hidden="true">View figure ↗</span>
+  </a>
+  <div class="research-card__body">
+    <h4><a href="{{ include.paper }}">{{ include.title }} <span class="research-card__venue">({{ include.venue }})</span></a></h4>
+    <p>{{ include.description }}</p>
+    {% if include.poster %}<a class="research-card__poster" href="{{ include.poster }}" target="_blank" rel="noopener" aria-label="{{ include.title }}: view poster (opens in a new tab)">Poster <span aria-hidden="true">↗</span></a>{% endif %}
+  </div>
+</article>

@@ -68,17 +68,38 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
 
 These three topics connect the Alpha systems with my research on trustworthy learning&nbsp;and&nbsp;machine&nbsp;reasoning.
 
+<nav class="research-nav" aria-label="Research topics">
+  <a href="#topic-1"><span>01</span> Methodology</a>
+  <a href="#topic-2"><span>02</span> Evaluation</a>
+  <a href="#topic-3"><span>03</span> Application</a>
+</nav>
+
 <section class="research-topic research-topic--1" id="topic-1" markdown="1">
 
 <h3 class="research-topic__title"><span>Topic 1 (Methodology):</span> <em>How to conduct trustworthy reasoning&nbsp;and&nbsp;solve&nbsp;problems?</em></h3>
 
 Learning and coordination methods inform **AlphaApollo's reasoning** and **AlphaHebe's model&nbsp;and&nbsp;harness&nbsp;optimization**.
 
-- **[CoDaPO (ICML&nbsp;2026)](https://arxiv.org/abs/2606.07950)**： Adapting policy optimization to model confidence&nbsp;and&nbsp;task&nbsp;difficulty.
+<div class="research-highlights" markdown="0">
+{% include research-card.html
+  title="CoDaPO" venue="ICML&nbsp;2026" paper="https://arxiv.org/abs/2606.07950"
+  figure="/_pages/data/figures/CoDaPO.png" preview="/images/research/codapo.webp" width="1000" height="634"
+  alt="CoDaPO weights and resamples questions by confidence and difficulty, compared with uniform GRPO values."
+  description="Adapting policy optimization to model confidence and task difficulty."
+%}
+{% include research-card.html
+  title="ECON" venue="ICML&nbsp;2025" paper="https://arxiv.org/abs/2506.08292"
+  figure="/_pages/data/figures/ECON.png" preview="/images/research/econ.webp" width="1000" height="483"
+  alt="ECON coordinates execution LLMs through belief networks and a coordinator LLM."
+  description="Coordinating agent beliefs using the Bayesian Nash equilibrium."
+  poster="/_pages/data/poster-ECON.pdf"
+%}
+</div>
+
 - **[RewardFlow (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2603.18859)**： Estimating action-level rewards from the structure&nbsp;of&nbsp;state&nbsp;graphs.
 - **[TACA (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2611.11330)**： Assigning credit across tool-use transitions for more&nbsp;reliable&nbsp;agent&nbsp;learning.
-- **[ECON (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08292)**： Coordinating agent beliefs using the&nbsp;Bayesian&nbsp;Nash&nbsp;equilibrium.
 - **[Co-rewarding (ICLR&nbsp;2026)](https://openreview.net/forum?id=fDk95XPsCU)**： Self-supervised reinforcement learning&nbsp;to&nbsp;improve&nbsp;reasoning.
+{: .featured-publications}
 
 <details class="more-publications" markdown="1">
 <summary>More in this topic</summary>
@@ -100,10 +121,26 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 
 Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits,&nbsp;robustness,&nbsp;and&nbsp;safety.
 
-- **[Landscape of Thoughts (ICLR&nbsp;2026)](https://arxiv.org/abs/2503.22165)**： Visualizing the reasoning processes&nbsp;of&nbsp;language&nbsp;models.
-- **[AR-Bench (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08295)**： Evaluating reasoning and question asking when key&nbsp;information&nbsp;is&nbsp;missing.
+<div class="research-highlights" markdown="0">
+{% include research-card.html
+  title="Landscape of Thoughts" venue="ICLR&nbsp;2026" paper="https://arxiv.org/abs/2503.22165"
+  figure="/_pages/data/figures/Landscape.png" preview="/images/research/landscape.webp" width="1000" height="480"
+  alt="Reasoning trajectories form landscapes that reveal different paths to correct and incorrect answers."
+  description="Visualizing the reasoning processes of language models."
+  poster="/_pages/data/poster-landscape.png"
+%}
+{% include research-card.html
+  title="AR-Bench" venue="ICML&nbsp;2025" paper="https://arxiv.org/abs/2506.08295"
+  figure="/_pages/data/figures/AR-Bench.png" preview="/images/research/ar-bench.webp" width="1000" height="286"
+  alt="Active reasoning asks questions to obtain missing facts before deriving a solution."
+  description="Evaluating reasoning and question asking when key information is missing."
+  poster="/_pages/data/poster-ARBench.pdf"
+%}
+</div>
+
 - **[NoRa (NeurIPS&nbsp;2024)](https://arxiv.org/abs/2410.23856)**： Studying how noisy reasoning steps affect a&nbsp;model's&nbsp;final&nbsp;answer.
 - **[DeepInception (NeurIPS&nbsp;2024 SafeGenAI&nbsp;Workshop)](https://arxiv.org/abs/2311.03191)**： Probing language-model safety&nbsp;with&nbsp;jailbreak&nbsp;prompts.
+{: .featured-publications}
 
 <details class="more-publications" markdown="1">
 <summary>More in this topic</summary>
@@ -127,11 +164,26 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 
 Applications in spatial reasoning, molecules, and knowledge graphs connect the loop&nbsp;to&nbsp;scientific&nbsp;discovery.
 
+<div class="research-highlights" markdown="0">
+{% include research-card.html
+  title="RePO" venue="ICLR&nbsp;2026" paper="https://arxiv.org/abs/2603.05900"
+  figure="/_pages/data/figures/RePO.png" preview="/images/research/repo.webp" width="1000" height="417"
+  alt="RePO combines reference guidance and verifiable rewards to improve molecular optimization."
+  description="Learning to optimize molecules with LLMs and reference examples."
+%}
+{% include research-card.html
+  title="Neural Atoms" venue="ICLR&nbsp;2024" paper="https://arxiv.org/abs/2311.01276"
+  figure="/_pages/data/figures/neural-atoms.png" preview="/images/research/neural-atoms.webp" width="1000" height="376"
+  alt="Neural atoms create communication channels between distant atoms in a molecular graph."
+  description="Modeling interactions across distant atoms in molecular graphs."
+  poster="/_pages/data/poster-neural-atoms.png"
+%}
+</div>
+
 - **[Spatial Harness (NeurIPS&nbsp;2026)](https://spatial-harness.github.io/)**： Grounding spatial reasoning in world states checked by&nbsp;a&nbsp;physics&nbsp;engine.
-- **[RePO (ICLR&nbsp;2026)](https://arxiv.org/abs/2603.05900)**： Learning to optimize molecules with LLMs&nbsp;and&nbsp;reference&nbsp;examples.
 - **[Learning to Evolve (ICML&nbsp;2026 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)**： Training molecular refinement with rewards&nbsp;for&nbsp;stepwise&nbsp;progress.
-- **[Neural Atoms (ICLR&nbsp;2024)](https://arxiv.org/abs/2311.01276)**： Modeling interactions across distant atoms&nbsp;in&nbsp;molecular&nbsp;graphs.
 - **[AdaProp (KDD&nbsp;2023)](https://arxiv.org/abs/2205.15319)**： Adapting graph propagation for scalable reasoning&nbsp;on&nbsp;knowledge&nbsp;graphs.
+{: .featured-publications}
 
 <details class="more-publications" markdown="1">
 <summary>More in this topic</summary>
