@@ -62,7 +62,6 @@
   .sidebar { position: sticky; top: calc(var(--profile-header-height) + 24px); align-self: start; }
   .sidebar .author__name { font-size: 20px; line-height: 1.35; }
   .sidebar .author__name-main { display: block; text-wrap: balance; }
-  .sidebar .author__name-chinese { display: block; margin-top: 5px; color: var(--profile-muted); font-size: 14px; font-weight: 400; letter-spacing: .1em; }
   .sidebar .author__bio { color: var(--profile-muted); font-size: 13px; line-height: 1.5; text-wrap: balance; }
   .sidebar .author__avatar img { width: 152px; border-color: var(--profile-border); }
   .sidebar .author__description { white-space: normal; }
