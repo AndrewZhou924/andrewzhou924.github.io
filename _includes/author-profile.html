@@ -5,15 +5,15 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name }}" width="175" height="175">
+    <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name | escape }}" width="175" height="175">
   </div>
 
   <div class="author__content">
-    <h3 class="author__name" aria-label="{{ author.name }}">
+    <h3 class="author__name">
       {% if author.name == site.author.name %}
-        <span class="author__name-main">{{ site.data.identity.sidebar_name }}</span>
-        <span class="author__name-alias">{{ site.data.identity.sidebar_alias }}</span>
-      {% else %}{{ author.name }}{% endif %}
+        <span class="author__name-main">{{ author.name | escape }}</span>
+        <span class="author__name-chinese" lang="zh-Hans">{{ site.data.identity.chinese_name }}</span>
+      {% else %}{{ author.name | escape }}{% endif %}
     </h3>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>

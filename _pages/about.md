@@ -9,8 +9,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-# Hi! I am Zhanke&nbsp;(Andrew)&nbsp;Zhou
-{: #about-me .profile-title}
+<h1 id="about-me" class="profile-title">Hi! I am {{ site.author.name | escape }} <span class="profile-title__chinese" lang="zh-Hans">{{ site.data.identity.chinese_name }}</span></h1>
 
 I study **trustworthy machine reasoning with foundation models**, from reliable problem solving&nbsp;to&nbsp;scientific&nbsp;discovery.
 {: .profile-intro}

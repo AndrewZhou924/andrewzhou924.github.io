@@ -1,6 +1,9 @@
+---
+layout: null
+---
 {
-    "name": "Zhanke (Andrew) Zhou",
-    "short_name": "Andrew Zhou",
+    "name": {{ site.author.name | jsonify }},
+    "short_name": {{ site.author.name | jsonify }},
     "start_url": "/",
     "icons": [
        {

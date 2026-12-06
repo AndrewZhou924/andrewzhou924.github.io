@@ -61,8 +61,8 @@
   .page .page__inner-wrap .page__content { float: none; width: 100%; }
   .sidebar { position: sticky; top: calc(var(--profile-header-height) + 24px); align-self: start; }
   .sidebar .author__name { font-size: 20px; line-height: 1.35; }
-  .sidebar .author__name-main { display: block; white-space: nowrap; }
-  .sidebar .author__name-alias { display: block; margin-top: 2px; color: var(--profile-muted); font-size: 14px; font-weight: 400; }
+  .sidebar .author__name-main { display: block; text-wrap: balance; }
+  .sidebar .author__name-chinese { display: block; margin-top: 5px; color: var(--profile-muted); font-size: 14px; font-weight: 400; letter-spacing: .1em; }
   .sidebar .author__bio { color: var(--profile-muted); font-size: 13px; line-height: 1.5; text-wrap: balance; }
   .sidebar .author__avatar img { width: 152px; border-color: var(--profile-border); }
   .sidebar .author__description { white-space: normal; }
@@ -87,6 +87,7 @@
     img { max-width: 100%; height: auto; }
     a:hover img { box-shadow: none; }
     .profile-intro { font-size: 18px; line-height: 1.6; }
+    .profile-title__chinese { display: inline-block; color: var(--profile-muted); font-size: .6em; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
     .date-range { white-space: nowrap; }
   }
   .page__content .alpha-intro {
@@ -245,8 +246,12 @@
     .hiring-callout { padding: 14px; }
     .hiring-callout h2 { font-size: 18px; }
   }
+  .profile-navigation .profile-navigation__home { font-size: 14px; gap: 8px; }
+}
+
+@media (max-width: 800px) {
+  .profile-site { --profile-header-height: 99px; }
   .profile-navigation { padding: 8px 16px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
-  .profile-navigation__home { font-size: 15px; }
   .profile-navigation nav { grid-column: 1 / -1; grid-row: 2; margin: 0 -4px; gap: 0; justify-content: space-between; }
   .profile-navigation nav a { padding: 0 4px; font-size: 13px; }
   .theme-toggle { grid-column: 2; grid-row: 1; min-height: 40px; padding: 6px 10px; }

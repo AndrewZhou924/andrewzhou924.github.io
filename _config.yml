@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Zhanke (Andrew) Zhou"
+title                    : '"Andrew" Zhanke Zhou'
 description              : "Trustworthy machine reasoning with foundation models."
 repository               : "AndrewZhou924/andrewzhou924.github.io"
 url                      : "https://andrewzhou924.github.io"
@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Zhanke (Andrew) Zhou"
+  name             : '"Andrew" Zhanke Zhou'
   avatar           : "images/Avatar-square.jpg"
   bio              : "PhD, Hong Kong Baptist University"
   location         :
