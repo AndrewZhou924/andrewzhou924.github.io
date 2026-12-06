@@ -1,6 +1,9 @@
 <header class="masthead">
   <div class="profile-navigation">
-    <a class="profile-navigation__home" href="{{ '/' | relative_url }}">Zhanke Zhou</a>
+    <a class="profile-navigation__home" href="{{ '/' | relative_url }}" aria-label="{{ site.data.identity.masthead_name }} — home">
+      <img src="{{ '/images/site-mark.svg' | relative_url }}" alt="" width="32" height="32">
+      <span>{{ site.data.identity.masthead_name }}</span>
+    </a>
     <nav aria-label="Main navigation">
       {% for link in site.data.navigation.main %}
         <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
