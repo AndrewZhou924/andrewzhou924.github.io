@@ -1,36 +1,11 @@
 main:
   - title: "About"
     url: "/#about-me"
-
-  - title: "Alpha Systems"
+  - title: "Systems"
     url: "/#alpha-systems"
-
   - title: "Research"
     url: "/#research"
-
-  - title: "Education"
-    url: "/#-education-and-experience"
-
-  - title: "Core Publications"
-    url: "/#-core-publications"
-
-  - title: "Selected Publications"
-    url: "/#-selected-publications"
-
-  - title: "Workshops"
-    url: "/#workshop-papers"
-
-  - title: "Reports"
-    url: "/#technical-reports"
-
-  - title: "Awards"
-    url: "/#-awards"
-
-  - title: "Talks"
-    url: "/#-talks"
-
-  - title: "Services"
-    url: "/#-services"
-
-  - title: "Teaching"
-    url: "/#-teaching"
+  - title: "Contact"
+    url: "/#collaborations"
+  - title: "More"
+    url: "/#more"
