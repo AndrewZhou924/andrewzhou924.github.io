@@ -4,7 +4,7 @@
   --profile-text: #efeae3; --profile-muted: #b8afa4; --profile-border: #403c36;
   --profile-link: #cbbba7; --profile-link-hover: #f0e0cc; --profile-underline: #7d6e5b;
   --profile-focus: #ddc7ac; --profile-selection-bg: #594b3b; --profile-selection-text: #fff8ef;
-  --hiring-bg: #2d2821; --hiring-border: #6e5d42; --hiring-accent: #e0c397; --hiring-button-text: #241f18;
+  --hiring-bg: #2d2821; --hiring-border: #6e5d42; --hiring-accent: #e0c397;
   --apollo: #dda0a4; --diana: #9db7ce; --hebe: #a2c0ab;
   --figure-bg: #101010;
   // Paper diagrams: white becomes charcoal, black labels become light, hues stay recognizable.
@@ -28,7 +28,6 @@
   --hiring-bg: #f6efe4;
   --hiring-border: #ddcfb9;
   --hiring-accent: #6e512a;
-  --hiring-button-text: #fffdf9;
   --apollo: #9d4b54;
   --diana: #466784;
   --hebe: #46705a;
@@ -152,14 +151,16 @@
   .more-publications { font-size: 15px; }
   .publication-resources { font-size: 14px; padding: 10px 0; }
   .hiring-callout {
-    padding: 22px 24px; margin: 24px 0 28px; border: 1px solid var(--hiring-border); border-left: 4px solid var(--hiring-accent); border-radius: 12px; background: var(--hiring-bg);
-    h2 { border: 0; margin: 0 0 12px; padding: 0; font-size: 22px; color: var(--hiring-accent); text-wrap: pretty; }
-    p { margin: 0 0 12px; }
-    .hiring-callout__remote { font-size: 14px; color: var(--hiring-accent); }
-    .hiring-callout__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
-    .hiring-callout__contact { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 16px; border-radius: 7px; background: var(--hiring-accent); color: var(--hiring-button-text); text-decoration: none; font-size: 14px; font-weight: 600; }
-    .hiring-callout__contact:hover { background: var(--profile-link-hover); color: var(--hiring-button-text); text-decoration: underline; }
-    .hiring-callout__group { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 14px; }
+    padding: 16px 18px; margin: 20px 0; border: 1px solid var(--hiring-border); border-left: 3px solid var(--hiring-accent); border-radius: 10px; background: var(--hiring-bg);
+    h2 { border: 0; margin: 0 0 8px; padding: 0; font-size: 20px; color: var(--hiring-accent); text-wrap: pretty; }
+    h2 a { color: inherit; text-decoration: none; }
+    h2 a:hover { text-decoration: underline; }
+    h2 span { font-size: 14px; }
+    p { margin: 0; font-size: 15px; line-height: 1.55; }
+    p + p { margin-top: 8px; }
+    .hiring-callout__remote { color: var(--hiring-accent); }
+    .hiring-callout__note { font-size: 14px; color: var(--profile-muted); }
+    .hiring-callout__contact { color: var(--hiring-accent); font-weight: 600; }
   }
   .paper-box { border-color: var(--profile-border); gap: 20px; align-items: start; }
   .paper-box .paper-box-image { max-width: 120px; width: 120px; min-width: 0; background: var(--figure-bg); border-radius: 6px; overflow: hidden; }
@@ -230,8 +231,8 @@
     .research-highlights { grid-template-columns: 1fr; gap: 14px; }
     .research-card__image { aspect-ratio: 2.1 / 1; }
     .more-publications { font-size: 15px; }
-    .hiring-callout { padding: 18px 16px; }
-    .hiring-callout h2 { font-size: 21px; }
+    .hiring-callout { padding: 14px; }
+    .hiring-callout h2 { font-size: 18px; }
   }
   .profile-navigation { padding: 8px 16px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
   .profile-navigation__home { font-size: 15px; }

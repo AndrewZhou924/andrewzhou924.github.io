@@ -17,14 +17,9 @@ I study **trustworthy machine reasoning with foundation models**, from reliable 
 I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/). Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
 <section class="hiring-callout" id="collaborations" aria-labelledby="hiring-title">
-  <h2 id="hiring-title">Join the TMLR Group</h2>
-  <p>We’re recruiting <strong>visiting students, trainees, research assistants, Ph.D. students, and postdoctoral researchers</strong> to advance trustworthy machine reasoning, agentic systems, and AI for science.</p>
-  <p class="hiring-callout__remote"><strong>Remote research collaborations are welcome.</strong></p>
-  <p>If you’re interested in working with me, please <a href="mailto:andrewzhou924@gmail.com?cc=bhanml%40comp.hkbu.edu.hk&amp;subject=TMLR%20Group%20research%20opportunities">email me</a> and cc <a href="https://bhanml.github.io/">Prof.&nbsp;Bo&nbsp;Han</a>.</p>
-  <div class="hiring-callout__actions">
-    <a class="hiring-callout__contact" href="mailto:andrewzhou924@gmail.com?cc=bhanml%40comp.hkbu.edu.hk&amp;subject=TMLR%20Group%20research%20opportunities">Get in touch <span aria-hidden="true">→</span></a>
-    <a class="hiring-callout__group" href="https://bhanml.github.io/group.html">About the group <span aria-hidden="true">↗</span></a>
-  </div>
+  <h2 id="hiring-title"><a class="hiring-callout__group" href="https://bhanml.github.io/group.html">Join the TMLR Group <span aria-hidden="true">↗</span></a></h2>
+  <p>We’re recruiting <strong>visiting students, trainees, RAs, PhD students, and postdocs</strong> for research on trustworthy machine reasoning, agentic systems, and AI for science. <strong class="hiring-callout__remote">Remote collaboration is welcome.</strong></p>
+  <p class="hiring-callout__note">If you’d like to work with me, please <a class="hiring-callout__contact" href="mailto:andrewzhou924@gmail.com?cc=bhanml%40comp.hkbu.edu.hk&amp;subject=TMLR%20Group%20research%20opportunities">email me</a> and cc <a href="https://bhanml.github.io/">Prof.&nbsp;Bo&nbsp;Han</a>.</p>
 </section>
 
 ## Alpha systems
