@@ -67,8 +67,8 @@
   .sidebar .author__description { white-space: normal; }
   .sidebar .author__description p { margin: 0 0 14px; color: var(--profile-muted); font-size: 13px; line-height: 1.6; text-wrap: balance; }
   .sidebar .author__urls { color: var(--profile-muted); }
-  .sidebar .author__urls a { color: var(--profile-link); font-size: 14px; padding: 5px 0; }
-  .sidebar .author__urls a:hover { color: var(--profile-link-hover); }
+  .sidebar .author__urls a { color: var(--profile-muted); text-decoration-color: currentColor; font-size: 14px; padding: 5px 0; }
+  .sidebar .author__urls a:hover { color: var(--profile-text); }
   .sidebar .author__urls i { color: var(--profile-muted); }
   .sidebar .author__urls-wrapper { cursor: default; }
   .page__content {
