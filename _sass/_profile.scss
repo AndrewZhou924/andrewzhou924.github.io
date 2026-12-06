@@ -12,6 +12,10 @@
   --profile-focus: #856746;
   --profile-selection-bg: #e7dbc9;
   --profile-selection-text: #24292e;
+  --hiring-bg: #f8f0e1;
+  --hiring-border: #dbc7a7;
+  --hiring-accent: #6e512a;
+  --hiring-button-text: #fffdf9;
   --apollo: #9d4b54;
   --diana: #466784;
   --hebe: #46705a;
@@ -132,10 +136,15 @@
   }
   .more-publications { font-size: 15px; }
   .publication-resources { font-size: 14px; padding: 10px 0; }
-  .research-collaborations {
-    padding: 20px; margin: 24px 0; border: 1px solid var(--profile-border); border-radius: 12px; background: var(--profile-surface);
-    h2 { border: 0; margin: 0 0 12px; padding: 0; font-size: 21px; }
-    p { margin: 0; }
+  .hiring-callout {
+    padding: 22px 24px; margin: 24px 0 28px; border: 1px solid var(--hiring-border); border-left: 4px solid var(--hiring-accent); border-radius: 12px; background: var(--hiring-bg);
+    h2 { border: 0; margin: 0 0 12px; padding: 0; font-size: 22px; color: var(--hiring-accent); text-wrap: pretty; }
+    p { margin: 0 0 12px; }
+    .hiring-callout__remote { font-size: 14px; color: var(--hiring-accent); }
+    .hiring-callout__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
+    .hiring-callout__contact { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 16px; border-radius: 7px; background: var(--hiring-accent); color: var(--hiring-button-text); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .hiring-callout__contact:hover { background: var(--profile-link-hover); color: var(--hiring-button-text); text-decoration: underline; }
+    .hiring-callout__group { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 14px; }
   }
   .career-details { border-bottom: 1px solid var(--profile-border); }
   .career-details summary { font-weight: 600; padding: 12px 0; }
@@ -194,7 +203,8 @@
     .research-highlights { grid-template-columns: 1fr; gap: 14px; }
     .research-card__image { aspect-ratio: 2.1 / 1; }
     .more-publications { font-size: 15px; }
-    .research-collaborations { padding: 16px; }
+    .hiring-callout { padding: 18px 16px; }
+    .hiring-callout h2 { font-size: 21px; }
   }
   .profile-navigation { padding: 8px 16px; }
   .profile-navigation__home { width: 100%; font-size: 15px; }
@@ -208,6 +218,7 @@
     --profile-text: #efeae3; --profile-muted: #b8afa4; --profile-border: #46413a;
     --profile-link: #cbbba7; --profile-link-hover: #f0e0cc; --profile-underline: #7d6e5b;
     --profile-focus: #ddc7ac; --profile-selection-bg: #594b3b; --profile-selection-text: #fff8ef;
+    --hiring-bg: #332b20; --hiring-border: #806c48; --hiring-accent: #e7c78f; --hiring-button-text: #241f18;
     --apollo: #dda0a4; --diana: #9db7ce; --hebe: #a2c0ab;
   }
 }

@@ -19,6 +19,15 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
 [GitHub](https://github.com/AndrewZhou924) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
 {: .profile-contact}
 
+<section class="hiring-callout" id="collaborations" aria-labelledby="hiring-title">
+  <h2 id="hiring-title">Join the TMLR Group</h2>
+  <p>We’re recruiting <strong>visiting students, trainees, research assistants, Ph.D. students, and postdoctoral researchers</strong> to advance trustworthy machine reasoning, agentic systems, and AI for science.</p>
+  <p class="hiring-callout__remote"><strong>Remote research collaborations are welcome.</strong></p>
+  <div class="hiring-callout__actions">
+    <a class="hiring-callout__contact" href="mailto:andrewzhou924@gmail.com?subject=TMLR%20Group%20research%20opportunities">Get in touch <span aria-hidden="true">→</span></a>
+    <a class="hiring-callout__group" href="https://bhanml.github.io/group.html">About the group <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
 
 <picture class="profile-figure">
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="/images/alpha/profile-header-mobile-dark.svg">
@@ -200,14 +209,6 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 
 [Publication details, code, slides, and recordings](/publications/) · [Full record on Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en)
 {: .publication-resources}
-
-<section class="research-collaborations" id="collaborations" markdown="1">
-
-## Research collaborations
-
-We welcome collaborations with **visiting Ph.D. students, research assistants, and undergraduate researchers** interested in trustworthy reasoning and scientific discovery. To discuss opportunities,&nbsp;please&nbsp;[email&nbsp;me](mailto:andrewzhou924@gmail.com).
-
-</section>
 
 ## More about my work
 {: #more}
