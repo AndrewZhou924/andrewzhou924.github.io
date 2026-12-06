@@ -23,8 +23,9 @@ I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanm
   <h2 id="hiring-title">Join the TMLR Group</h2>
   <p>We’re recruiting <strong>visiting students, trainees, research assistants, Ph.D. students, and postdoctoral researchers</strong> to advance trustworthy machine reasoning, agentic systems, and AI for science.</p>
   <p class="hiring-callout__remote"><strong>Remote research collaborations are welcome.</strong></p>
+  <p>If you’re interested in working with me, please <a href="mailto:andrewzhou924@gmail.com?cc=bhanml%40comp.hkbu.edu.hk&amp;subject=TMLR%20Group%20research%20opportunities">email me</a> and cc <a href="https://bhanml.github.io/">Prof.&nbsp;Bo&nbsp;Han</a>.</p>
   <div class="hiring-callout__actions">
-    <a class="hiring-callout__contact" href="mailto:andrewzhou924@gmail.com?subject=TMLR%20Group%20research%20opportunities">Get in touch <span aria-hidden="true">→</span></a>
+    <a class="hiring-callout__contact" href="mailto:andrewzhou924@gmail.com?cc=bhanml%40comp.hkbu.edu.hk&amp;subject=TMLR%20Group%20research%20opportunities">Get in touch <span aria-hidden="true">→</span></a>
     <a class="hiring-callout__group" href="https://bhanml.github.io/group.html">About the group <span aria-hidden="true">↗</span></a>
   </div>
 </section>
