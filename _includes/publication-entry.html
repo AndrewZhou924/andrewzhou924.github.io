@@ -16,8 +16,9 @@
     </ul>
   </div>
   {% if publication.figure %}
-  <a class="publication-entry__figure" href="{{ publication.figure | relative_url | escape }}" aria-label="{{ publication.short_title | escape }}: view full figure">
+  <a class="publication-entry__figure{% if publication.figure_note %} publication-entry__figure--summary{% endif %}" href="{{ publication.figure | relative_url | escape }}" aria-label="{{ publication.short_title | escape }}: view full figure">
     <img src="{{ publication.preview | default: publication.figure | relative_url | escape }}" alt="{{ publication.figure_alt | escape }}" loading="lazy" decoding="async">
+    {% if publication.figure_note %}<span class="publication-entry__figure-note">{{ publication.figure_note | escape }}</span>{% endif %}
   </a>
   {% endif %}
 </article>

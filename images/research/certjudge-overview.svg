@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title description">
+  <title id="title">CertJudge: illustrated overview</title>
+  <desc id="description">Original website schematic based on CertJudge, https://openreview.net/forum?id=xmHP3UhGQ8. Human calibration and falsifiable checks of identity, bug monotonicity, specification monotonicity, and stability support a variance-aware trust index for selecting LLM judges of Lean artifacts. This is an illustrated summary, not a figure reproduced from the paper.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#446a8a"/></marker></defs>
+  <rect width="720" height="400" fill="#fff"/>
+  <g font-family="Avenir Next, Avenir, Arial, sans-serif" fill="#25313d">
+    <text x="30" y="45" font-size="30" font-weight="650">CertJudge</text>
+    <text x="30" y="75" font-size="19" fill="#526274">Calibrate judges of Lean artifacts</text>
+    <rect x="30" y="107" width="660" height="51" rx="12" fill="#edf3f8" stroke="#91abc0" stroke-width="1.5"/>
+    <text x="360" y="140" text-anchor="middle" font-size="22" font-weight="600">Human calibration + falsifiable property checks</text>
+    <path d="M360 162V183" fill="none" stroke="#446a8a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g fill="#f6f8fb" stroke="#b3c3d1" stroke-width="1.5">
+      <rect x="30" y="192" width="145" height="64" rx="10"/><rect x="190" y="192" width="155" height="64" rx="10"/>
+      <rect x="360" y="192" width="170" height="64" rx="10"/><rect x="545" y="192" width="145" height="64" rx="10"/>
+    </g>
+    <g font-size="18" text-anchor="middle"><text x="102" y="231">Identity</text><text x="267" y="219">Bug</text><text x="267" y="241">monotonicity</text><text x="445" y="219">Specification</text><text x="445" y="241">monotonicity</text><text x="617" y="231">Stability</text></g>
+    <g fill="none" stroke="#446a8a" stroke-width="2.5"><path d="M102 258V277H617V258M267 258V277M445 258V277"/><path d="M360 277V300" marker-end="url(#arrow)"/></g>
+    <rect x="125" y="308" width="470" height="54" rx="12" fill="#e7f0f7" stroke="#91abc0" stroke-width="1.5"/>
+    <text x="360" y="342" text-anchor="middle" font-size="22" font-weight="600" fill="#355d80">Trust index → Judge selection</text>
+  </g>
+</svg>
