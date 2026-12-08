@@ -1,0 +1,24 @@
+{% if site.data.visitor_map.enabled and page.analytics != false %}
+<footer class="visitor-map" id="visitor-map" aria-labelledby="visitor-map-title" hidden
+  data-image-url="{{ site.data.visitor_map.image_url | escape }}"
+  data-stats-url="{{ site.data.visitor_map.stats_url | escape }}"
+  data-site-url="{{ site.url | escape }}"
+  data-environment="{{ jekyll.environment | escape }}">
+  <div class="visitor-map__heading">
+    <h2 id="visitor-map-title">Website visitors</h2>
+    <span class="visitor-map__preview-label" hidden>Preview</span>
+  </div>
+  <div class="visitor-map__canvas">
+    <div class="visitor-map__placeholder" aria-hidden="true">{% include visitor-map-land.svg %}</div>
+    <div class="visitor-map__status" role="status" aria-live="polite">
+      <strong class="visitor-map__status-title">Pageviews &amp; visitor locations</strong>
+      <span class="visitor-map__status-detail">Loading visitor statistics…</span>
+    </div>
+    <a class="visitor-map__image-link" aria-label="View visitor statistics on MapMyVisitors" hidden></a>
+  </div>
+  <div class="visitor-map__footer">
+    <span>Approximate locations · <a href="https://mapmyvisitors.com/">MapMyVisitors</a></span>
+    <a class="visitor-map__stats-link" hidden>View statistics <span aria-hidden="true">↗</span></a>
+  </div>
+</footer>
+{% endif %}

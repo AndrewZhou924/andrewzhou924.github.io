@@ -1,5 +1,8 @@
 <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ asset_version }}"></script>
 <script src="{{ '/assets/js/navigation.js' | relative_url }}?v={{ asset_version }}"></script>
+{% if site.data.visitor_map.enabled and page.analytics != false %}
+<script src="{{ '/assets/js/visitor-map.js' | relative_url }}?v={{ asset_version }}"></script>
+{% endif %}
 
 {% if page.legacy_scripts != false %}
 <script src="{{ '/assets/js/main.min.js' | relative_url }}?v={{ asset_version }}"></script>

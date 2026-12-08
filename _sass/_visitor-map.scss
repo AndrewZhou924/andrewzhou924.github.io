@@ -1,0 +1,29 @@
+/* One compact map per page; theme changes never reload the counting image. */
+.profile-site .visitor-map {
+  width: 100%; max-width: 440px; margin: 44px auto 0;
+  border: 1px solid var(--profile-border); border-radius: 12px;
+  background: var(--profile-card); overflow: hidden;
+  [hidden], &[hidden] { display: none !important; }
+
+  .visitor-map__heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px 0; }
+  h2 { margin: 0; padding: 0; border: 0; font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1.5; color: var(--profile-text); }
+  .visitor-map__preview-label { padding: 2px 7px; border: 1px solid var(--profile-border); border-radius: 5px; color: var(--profile-muted); font-size: 12px; }
+  .visitor-map__canvas { position: relative; aspect-ratio: 5 / 3; margin: 10px 12px; overflow: hidden; border-radius: 6px; background: var(--profile-surface); }
+  .visitor-map__placeholder { position: absolute; inset: 0; color: var(--profile-link); opacity: .24; display: grid; align-items: center; }
+  .visitor-map__placeholder svg { display: block; width: 100%; height: 100%; }
+  .visitor-map__status {
+    position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+    padding: 18px; text-align: center; color: var(--profile-text);
+    strong, span { padding: 3px 8px; background: var(--profile-card); border-radius: 5px; }
+    strong { font-size: 16px; font-weight: 600; }
+    span { color: var(--profile-muted); font-size: 13px; text-wrap: pretty; }
+  }
+  .visitor-map__image-link { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; background: var(--figure-bg); }
+  .visitor-map__image { display: block; width: 100%; height: 100%; object-fit: contain; filter: var(--figure-filter); }
+  .visitor-map__footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 16px; padding: 0 18px 12px; color: var(--profile-muted); font-size: 12px; line-height: 1.6; }
+  .visitor-map__footer a { display: inline-block; min-height: 24px; padding: 2px 0; color: var(--profile-muted); text-decoration: none; }
+  .visitor-map__footer a:hover { color: var(--profile-link-hover); text-decoration: underline; }
+  .visitor-map__stats-link { font-weight: 600; }
+}
+
+@media print { .profile-site .visitor-map { display: none; } }
