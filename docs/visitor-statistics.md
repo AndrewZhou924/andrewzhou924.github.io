@@ -19,9 +19,36 @@ breakdown. The old ClustrMaps configuration in the excluded backup page is not u
    canonical website page and confirm both the successful image request and the
    corresponding visit on **this website's** statistics page.
 
-No new widget has been registered yet. Both URLs are intentionally empty; the
-published site hides the component until they are supplied. Localhost displays a
-design preview with no invented counts or geographic dots and no tracking requests.
+The widget was registered on **2026-12-09** for
+`https://andrewzhou924.github.io/`. The generated image embed is configured in
+`_data/visitor_map.yml`; its public report is
+[Visitor Traffic for andrewzhou924.github.io](https://mapmyvisitors.com/web/1c9z2).
+The report's heading was checked against the canonical website URL. Its initial
+total was zero before image checks. Three provider-side preview requests compared
+image sizes and map contrast; the selected embed loads at 440 × 228 pixels. These
+are installation checks, not evidence of live website visits. The report then
+showed three total pageviews, all from those checks.
+
+The widget shows **total pageviews**, with a white ocean, grey-blue land, and dark
+text. The image is rendered at up to 414 CSS pixels inside the card, and uses the
+same dark-mode filter as the site's paper figures. The native 440-pixel image keeps
+the provider's counter text readable; a larger raster downscales that text too far.
+The reserved canvas matches the returned image's aspect ratio.
+
+This integration is currently **local only**. Localhost displays a design preview
+with no invented counts or geographic dots and no tracking requests, even with
+the real embed configured. Live counting must be checked after a separately
+authorized deployment; historical website traffic is not imported.
+
+## Local validation on 2026-12-09
+
+The production Jekyll build, JavaScript syntax check, and whitespace check passed.
+All 35 browser checks passed, covering the homepage and publication archive at
+320, 390, 1024, and 1440 pixels in both themes, plus configured-image rendering,
+host/environment restrictions, privacy opt-outs, duplicate initialization, and
+failed or delayed requests. The browser checks replayed the already-loaded image
+locally instead of contacting MapMyVisitors. Light and dark screenshots were also
+visually reviewed. Canonical-site counting remains a post-deployment check.
 
 ## Counting and appearance
 

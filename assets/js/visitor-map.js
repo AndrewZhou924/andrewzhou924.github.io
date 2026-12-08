@@ -49,9 +49,9 @@
 
   var image = new Image();
   image.className = 'visitor-map__image';
-  image.alt = 'Recent pageviews and approximate visitor locations, supplied by MapMyVisitors.';
+  image.alt = 'Total pageviews and approximate visitor locations, supplied by MapMyVisitors.';
   image.width = 440;
-  image.height = 264;
+  image.height = 228;
   image.decoding = 'async';
   image.fetchPriority = 'low';
   image.referrerPolicy = 'strict-origin-when-cross-origin';

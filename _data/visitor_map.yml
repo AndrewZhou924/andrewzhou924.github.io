@@ -1,6 +1,6 @@
 # MapMyVisitors public image embed for https://andrewzhou924.github.io/.
-# Paste the generated image src and public statistics link; no API key is needed.
+# Registered on 2026-12-09; these are public embed URLs, not account credentials.
 # Empty URLs hide the widget on the live site and show a local design preview only.
 enabled: true
-image_url: ""
-stats_url: ""
+image_url: "https://mapmyvisitors.com/map.png?cl=7d91a6&w=440&t=tt&d=70ipk0sv-LRKXIdN7LpHpQJzeGBCH00NvVV4cuxZwUY&co=ffffff&ct=27313d"
+stats_url: "https://mapmyvisitors.com/web/1c9z2"
