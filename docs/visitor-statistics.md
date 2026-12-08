@@ -35,10 +35,15 @@ same dark-mode filter as the site's paper figures. The native 440-pixel image ke
 the provider's counter text readable; a larger raster downscales that text too far.
 The reserved canvas matches the returned image's aspect ratio.
 
-This integration is currently **local only**. Localhost displays a design preview
-with no invented counts or geographic dots and no tracking requests, even with
-the real embed configured. Live counting must be checked after a separately
-authorized deployment; historical website traffic is not imported.
+The integration was **deployed on 2026-12-09**, starting with commit `5a165c8`.
+GitHub Pages build and deployment run `48178176885` completed successfully. Live
+Chrome checks confirmed a successful counting-image response from the canonical
+website and an increase in the provider's live total from the three installation
+checks. Theme changes did not request the counting image again.
+
+Localhost continues to display a design preview with no invented counts or
+geographic dots and no tracking requests, even with the real embed configured.
+Historical website traffic is not imported.
 
 ## Local validation on 2026-12-09
 
@@ -48,7 +53,7 @@ All 35 browser checks passed, covering the homepage and publication archive at
 host/environment restrictions, privacy opt-outs, duplicate initialization, and
 failed or delayed requests. The browser checks replayed the already-loaded image
 locally instead of contacting MapMyVisitors. Light and dark screenshots were also
-visually reviewed. Canonical-site counting remains a post-deployment check.
+visually reviewed. Recheck canonical-site counting after future integration changes.
 
 ## Counting and appearance
 

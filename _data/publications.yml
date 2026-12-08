@@ -109,6 +109,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2606.04360"
   figure: "/_pages/data/figures/DeliberateEvolution.png"
+  preview: "/images/research/deliberate-evolution-preview.webp"
   figure_alt: "Deliberate Evolution overview figure"
   links:
     - label: "Paper"
@@ -174,6 +175,7 @@
   paper: "https://openreview.net/forum?id=fDk95XPsCU"
   # Figure 2, page 4; https://arxiv.org/pdf/2508.00410
   figure: "/images/research/co-rewarding.png"
+  preview: "/images/research/co-rewarding-preview.webp"
   figure_alt: "Co-rewarding uses complementary supervision through data-side and model-side rewards."
   links:
     - label: "Paper"
@@ -234,6 +236,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2506.08292"
   figure: "/_pages/data/figures/ECON.png"
+  preview: "/images/research/econ-preview.webp"
   figure_alt: "ECON overview figure"
   links:
     - label: "Paper"
@@ -276,6 +279,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2502.14604"
   figure: "/_pages/data/figures/NTTA.png"
+  preview: "/images/research/ntta-preview.webp"
   figure_alt: "NTTA overview figure"
   links:
     - label: "Paper"
@@ -324,6 +328,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2410.23856"
   figure: "/_pages/data/poster-NoRa.png"
+  preview: "/images/research/nora-preview.webp"
   figure_alt: "NoRa research poster"
   links:
     - label: "Paper"
@@ -370,6 +375,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2406.00806"
   figure: "/_pages/data/poster-EOE.png"
+  preview: "/images/research/eoe-preview.webp"
   figure_alt: "EOE research poster"
   links:
     - label: "Paper"
@@ -392,6 +398,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2403.10231.pdf"
   figure: "/_pages/data/poster-one-shot-subgraph.png"
+  preview: "/images/research/one-shot-subgraph-reasoning-preview.webp"
   figure_alt: "One-shot subgraph reasoning research poster"
   links:
     - label: "Paper"
@@ -455,6 +462,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2311.01196.pdf"
   figure: "/_pages/data/poster-RGIB.png"
+  preview: "/images/research/rgib-preview.webp"
   figure_alt: "RGIB research poster"
   links:
     - label: "Paper"
@@ -481,6 +489,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2306.09104.pdf"
   figure: "/_pages/data/poster-GRA.png"
+  preview: "/images/research/graph-reconstruction-attacks-preview.webp"
   figure_alt: "Graph reconstruction attacks research poster"
   links:
     - label: "Paper"
@@ -507,6 +516,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2205.15319.pdf"
   figure: "/_pages/data/poster-AdaProp.png"
+  preview: "/images/research/adaprop-preview.webp"
   figure_alt: "AdaProp research poster"
   links:
     - label: "Paper"
@@ -531,6 +541,7 @@
   category: "conference"
   paper: "https://arxiv.org/abs/2205.02460.pdf"
   figure: "/_pages/data/figures/KGTuner.png"
+  preview: "/images/research/kgtuner-preview.webp"
   figure_alt: "KGTuner overview figure"
   links:
     - label: "Paper"
@@ -603,6 +614,7 @@
   category: "workshop"
   paper: "https://arxiv.org/abs/2311.03191.pdf"
   figure: "/_pages/data/figures/DeepInception.png"
+  preview: "/images/research/deepinception-preview.webp"
   figure_alt: "DeepInception overview figure"
   links:
     - label: "Paper"
@@ -629,6 +641,7 @@
   category: "report"
   paper: "https://arxiv.org/abs/2510.06261"
   figure: "/_pages/data/figures/AlphaApollo.png"
+  preview: "/images/research/alphaapollo-preview.webp"
   figure_alt: "AlphaApollo system overview"
   links:
     - label: "Paper"
@@ -647,6 +660,7 @@
   category: "report"
   paper: "https://arxiv.org/abs/2610.20675"
   figure: "/_pages/data/figures/AlphaDiana.png"
+  preview: "/images/research/alphadiana-preview.webp"
   figure_alt: "AlphaDiana system overview"
   links:
     - label: "Paper"
@@ -665,6 +679,7 @@
   category: "report"
   paper: "https://arxiv.org/abs/2411.10023"
   figure: "/_pages/data/figures/MIA-survey.png"
+  preview: "/images/research/model-inversion-attacks-preview.webp"
   figure_alt: "Model inversion attacks survey overview figure"
   links:
     - label: "Paper"
